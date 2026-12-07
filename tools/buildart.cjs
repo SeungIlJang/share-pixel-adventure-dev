@@ -1,0 +1,9 @@
+// design/ 의 디자인 결과물을 모아 data/art.js 를 만든다(개발용). 사용: node tools/buildart.cjs
+const fs=require('fs'), vm=require('vm');
+const load=f=>{ const t=fs.readFileSync(f,'utf8').trim().replace(/,\s*$/,''); return vm.runInNewContext('({'+t+'})',Object.create(null),{timeout:2000}); };
+const files=['design/prompt1-enemyPx.txt','design/prompt2-design.txt','design/prompt3-design.txt','design/prompt4-design.txt','design/prompt5-design.txt','design/prompt6-design.txt','design/prompt7-design.txt','design/prompt8-design.txt','design/prompt9-design.txt','design/trap-design.txt','design/prompt10-design.txt','design/prompt11-design.txt','design/shade-design.txt','design/prompt12-design.txt','design/prompt13-design.txt','design/prompt14-design.txt','design/prompt15-design.txt','design/prompt16-design.txt','design/prompt17-design.txt','design/prompt18-design.txt','design/prompt19-design.txt','design/prompt20-design.txt','design/prompt21-design.txt','design/prompt22-design.txt','design/prompt23-design.txt','design/prompt24-design.txt','design/prompt25-design.txt','design/prompt26-design.txt','design/prompt27-design.txt','design/prompt28-design.txt','design/prompt29-design.txt'].filter(f=>fs.existsSync(f)); // prompt12 이후(장면 그림 · 시즌 2)는 결과물이 들어온 것만 읽는다
+const art={};
+for(const f of files){ const d=load(f); for(const tbl in d){ art[tbl]=art[tbl]||{}; for(const id in d[tbl]){ if(art[tbl][id]) throw new Error('겹침 '+tbl+'.'+id); art[tbl][id]=d[tbl][id]; } } }
+const body=Object.keys(art).map(tbl=>' '+tbl+':{\n'+Object.keys(art[tbl]).map(id=>'  '+JSON.stringify(id)+':'+JSON.stringify(art[tbl][id])).join(',\n')+'\n }').join(',\n');
+fs.writeFileSync('data/art.js','/* 모두의 픽셀모험 — 그림 데이터(자동 생성: node tools/buildart.cjs). 원본은 design/ 의 디자인 결과물. 직접 고치지 말 것 */\nwindow.ART={\n'+body+'\n};\n');
+console.log(Object.keys(art).map(t=>t+' '+Object.keys(art[t]).length).join(' · '), fs.statSync('data/art.js').size+' bytes');

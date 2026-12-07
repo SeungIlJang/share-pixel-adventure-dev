@@ -1,0 +1,336 @@
+tilePx:{
+  harbor:{ pal:{a:'#34383c', b:'#3a4147', c:'#41494e', d:'#273039', e:'#526673', f:'#3a6a8a', g:'#d8e0e4', h:'#a17b53'},
+    floor1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaabaaaaabaa", "aaaaaabaaaaabaa", "aaaacccaaaaabaa", "aaaaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbb", "aaaaaabaaaaabaa", "aaaaaabaaaaabaa", "aaaaaabaaaaabaa",
+      "bbbbbbbbbbbbbbb", "aaaaabaaaaabaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "aaaaaffdddaaaaa", "aaaaffffffdaaaa", "aaaffffffffdaaa",
+      "aafeeeeeeeeffaa", "afffffffffffffa", "dddgggggggggddd", "aadgggggggggdaa",
+      "aadeeedddhehdaa", "aadeeedddehedaa", "aadeeedddhehdaa", "aadeeedddeeedaa",
+      "aadeeedddeeedaa", "aadddddddddddaa", "aaaaaaaaaaaaaaa"
+    ],
+    floor2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaabaaaaabaaaa", "aaaabaaaaabaaaa", "aaaabaaaacccaaa", "aaaaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbb", "aaaabaaaaabaaaa", "aaaabaaaaabaaaa", "aaaabaaaaabaaaa",
+      "bbbbbbbbbbbbbbb", "aaabaaaaabaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall2:[
+      "aaaaaaaaaaaaaaa", "aaaaaffdddaaaaa", "aaaaffffffdaaaa", "aaaffffffffdaaa",
+      "aafeeeeeeeeffaa", "afffffffffffffa", "dddgggggggggddd", "aadgggggggggdaa",
+      "aaddddeegggedaa", "aaddddeggeggdaa", "aaddddeegggedaa", "aaddddeeegeedaa",
+      "aaddddeeeeeedaa", "aadddddddddddaa", "aaaaaaaaaaaaaaa"
+    ],
+  },
+  dock:{ pal:{a:'#243038', b:'#2d3840', c:'#37434a', d:'#17232e', e:'#2a3a48', f:'#52606a', g:'#1e3444', h:'#8b7c67'},
+    floor1:[
+      "aaaaaaaaaaaaaaa", "aaaaaabaaaaaaaa", "aaaaaabcaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaaaabbbaaaa", "aaaaaaaaaabaaaa", "aaaaaaaaaabcaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaaaaaaaabba", "aaaaabaaaaaaaaa", "aaaaabcaaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaaabbbaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaadddddddaaaaa", "aaadfffffdaaaaa",
+      "aaadefeeedaaaaa", "aaadeeffedafaaa", "adddeeeeffffffa", "adfdddddfffffff",
+      "adeeeefedfffffa", "adeeefeedhhhhha", "adeefeeedeeeeed", "adefeeeedeeeeea",
+      "adfeeeeedhhhhha", "addddddddadddaa", "aaaaaaaaaaadaaa"
+    ],
+    floor2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaabaaaa", "aaaaaaaaaabcaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaaaaaaaabba", "aaaaabaaaaaaaaa", "aaaaabcaaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaaabbbaaaaa", "aaaaaaaaabaaaaa", "aaaaaaaaabcaaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaaaaaaabbba", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaafaaaaaaa", "aaaaafffffaaaaa", "aaaafffffffaaaa",
+      "aaaaafffffaaaaa", "aaaaahhhhhaaaaa", "aaaafeeeeedfaaa", "aafffffeefffffa",
+      "affffffffffffff", "aafffffddfffffa", "aahhhhhdahhhhha", "adeeeeeddeeeeed",
+      "aaeeeeeaaeeeeea", "aahhhhhaahhhhha", "aaadddaaaadddaa"
+    ],
+    enc:[
+      "aaaaaaaaaaaaaaa", "aaaaaabaaaaaaaa", "aaaaaabcaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaaaabbbaaaa", "aaaaaaagaabaaaa", "aaagggggggggaaa", "bbgggffggggggbb",
+      "aggffggggggggga", "aagggggggcccgaa", "aaagggggggggaaa", "bbbbbbbgbbbbbbb",
+      "aaaaaaabbbaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+  },
+  desert:{ pal:{a:'#5a4c30', b:'#635335', c:'#6c5b3a', d:'#3b322a', e:'#6a5636', f:'#8b7147', g:'#6a5a34'},
+    floor1:[
+      "aaaaaaaaabbbaaa", "aaaaaaaaaaaabbb", "bbbaaaaaaaaaaaa", "aaabbbaaaaaaaaa",
+      "aaaaaabbbaaaaaa", "aaaaaaaaabbbaaa", "aaaaaaaaaaaabbb", "bbbaaaaaaaaaaaa",
+      "aaabbbaaaaaaaaa", "aaaaaabbbaaaaaa", "aaaacccaabbbaaa", "aaaaaaaaaaaabbb",
+      "bbbaaaaaaaaaaaa", "aaabbbaaaaaaaaa", "aaaaaabbbaaaaaa"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaddaaaa",
+      "aaaaaadddffdaaa", "aaaaaddfffffdaa", "aaaadffffffffda", "aaadfffffffffda",
+      "aaddffffffffffd", "aaefffffffffeed", "aeffffffeeeeeed", "ddeeeeeeeeeeeda",
+      "adeeeeeeeeeeeaa", "aadddeeeeeeaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    floor2:[
+      "aaaaaaaaabbbaaa", "aaaaaaaaaaaabbb", "bbbaaaaaaaaaaaa", "aaabbbaaaaaaaaa",
+      "aaaaaabbbaaaaaa", "aaaaaaaaabbbaaa", "aaaaaaaaaaaabbb", "bbbaaaaaaaaaaaa",
+      "aaabbbaaaaaaaaa", "aaaaaabbbaaaaaa", "aaaaaaaacccbaaa", "aaaaaaaaaaaabbb",
+      "bbbaaaaaaaaaaaa", "aaabbbaaaaaaaaa", "aaaaaabbbaaaaaa"
+    ],
+    wall2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaadddddaaaa",
+      "aaaaaddddffdaaa", "aaaaaddfffffdaa", "aaaadffffffffda", "aaadfffffffffda",
+      "aaddffffffffffd", "aaefffffffffeed", "aeffffffeeeeeed", "ddeeeeeeeeeeeda",
+      "adeeeeeeeeeeeaa", "aadddeeeeeeaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    enc:[
+      "aaaaaaaaabbbaaa", "aaaaaaaaaaaabbb", "bbbaaaaaaaaaaaa", "aaabbbaaaaafaaa",
+      "aaaaaabbbaafafa", "aaafaaaaaebfgaa", "aaafafaaaaefgbb", "bebfgaafaaagaaa",
+      "aaefgbafafaaaaa", "aaagaebfgaaaaaa", "aaaaccefgbbbaaa", "aaaaaaagaaaabbb",
+      "bbbaaaaaaaaaaaa", "aaabbbaaaaaaaaa", "aaaaaabbbaaaaaa"
+    ],
+  },
+  sandvault:{ pal:{a:'#3a3426', b:'#443b2b', c:'#4a4028', d:'#292622', e:'#4a4030', f:'#695c43', g:'#837052'},
+    floor1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb", "aaabcccaabaaaaa", "aaabaaaaabaaaaa",
+      "aaabaaaaabaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaabaaaaabaaaa", "aaaabaaaaabaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "ddddddddddddddd", "dfffffffffffffd", "deeeeeeeeeeeeed",
+      "degdgdddgdgdded", "degdgdgdgdgdged", "degdgdgdgdgdged", "dfffffffffffffd",
+      "deeeeeeeeeeeeed", "degdgdddgdgdded", "degdgdgdgdgdged", "degdgdgdgdgdged",
+      "dfffffffffffffd", "deeeeeeeeeeeeed", "ddddddddddddddd"
+    ],
+    floor2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb", "aaaaaabaacccbaa", "aaaaaabaaaaabaa",
+      "aaaaaabaaaaabaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaaabaaaaaba", "aaaaaaabaaaaaba", "aaaaaaaaaaaaaaa"
+    ],
+    wall2:[
+      "aaaaaaaaaaaaaaa", "ddddddddddddddd", "dfffffffffffffd", "deeeeeeeeeeeeed",
+      "degdgdddddddded", "degdgdddfdddded", "degdgddffffdded", "dfffffffffffffd",
+      "deeeeeeeeeffffd", "degdgdddgdgdded", "degdgdgdgdgdged", "degdgdgdgdgdged",
+      "dfffffffffffffd", "deeeeeeeeeeeeed", "ddddddddddddddd"
+    ],
+    enc:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb", "aaabccccabaaaaa", "aaacccceeeccaaa",
+      "aaceefeccccccaa", "accccccccccccca", "aacccccccccccaa", "bbbcccccccccbbb",
+      "aaaabaacaabaaaa", "aaaabaaaaabaaaa", "aaaaaaaaaaaaaaa"
+    ],
+  },
+  canyon:{ pal:{a:'#4a2c24', b:'#523027', c:'#5e382c', d:'#321e25', e:'#5a3428', f:'#6a3428', g:'#99523a'},
+    floor1:[
+      "aaaaaaaaaaaaaaa", "abaaaaaaaaaaaaa", "aabbcaaaaaaaaaa", "aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaabcaa", "aaaaaaaaaaaaaaa", "aaaaaaaabcaaaaa", "aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaa", "aaaaaaabaaaaaaa", "aaaaaaaabaaaaaa", "aaaabaaaaaaaaaa",
+      "aaaaabaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaffffaaaaa", "aaaaffffffffffd", "aafffffffffffff",
+      "fffffffffffffff", "ggggggggggggggg", "eeeeeeeeeeeeeee", "ddeeeeeeeeeeddd",
+      "fffffffffffffff", "ddeeeeeeeeeeddd", "eeeeeeeeeeeeeee", "ddeeeeeeeeeeddd",
+      "fffffffffffffff", "aaeeeeeeeeeeddd", "aaaaaadddddaaaa"
+    ],
+    floor2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaabaaaaaa", "aaaaaaaaabaaaaa",
+      "aaaaabaaaaaaaaa", "aaaaaabbcaaaaaa", "aaaaaaaaaaaaaaa", "aaaabcaaaaaaaaa",
+      "aaaaaaaaaaaaaaa", "abcaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaabaaa", "aaaaaaaaaaaabaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaffffaaaaa", "aaaaffffffffffd", "aafffffffffffff",
+      "fffffffffffffff", "ggggggggggggggg", "eeeeeeeeeeeeeee", "dddeeeeeeeedddd",
+      "fffffffdddddddd", "dddeeeeeeeeffff", "eeeeeeeeeeeeeee", "dddeeeeeeeedddd",
+      "fffffffffffffff", "aadeeeeeeeedddd", "aaaaaadddddaaaa"
+    ],
+    enc:[
+      "aaaaaaaaaaaaaaa", "abaaaaaaaaaaaaa", "aabbcaaaaaaaaaa", "aaaaaaaaaaafaaa",
+      "aaaaaaaaaaafcfa", "aaafaaaaaeafgaa", "aaafafaabcefgaa", "aeafgaafaaagaaa",
+      "aaefgaafafaaaaa", "aaagaeafgaaaaaa", "aaaaaaefgaaaaaa", "aaaabaagaaaaaaa",
+      "aaaaabaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+  },
+  snow:{ pal:{a:'#55606e', b:'#606c7b', c:'#6f7d8d', d:'#3a4450', e:'#687e93', f:'#aab6c4', g:'#e2ebf2'},
+    floor1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaacaaaaaaaaaaa", "aaaabaaaaaaaaaa",
+      "aaaabcaaaaaaaaa", "aaaaaaabaaaaaaa", "aaaaaaabcaaaaaa", "aaaaaabaaaaaaaa",
+      "aaaaaabcaaaaaaa", "aaaaaaacabaaaaa", "aaaaaaaaabcaaaa", "aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaadaaaaaaa", "aaaaaadgddaaaaa", "aaaaadggggddaaa",
+      "aaaadggggggddaa", "aaadfgggggggdaa", "aadfggggggggfda", "aadggfgggffggda",
+      "adfffffgffffffd", "dffeeefffffeeed", "deeefffeeeeeeed", "adeeeeeeeeeeeda",
+      "adeeeeeeeeeeeda", "addddeeeeeedaaa", "aaaaadddddaaaaa"
+    ],
+    floor2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaabaaaaaaaaa",
+      "aaaaabcaaaaaaaa", "aaaaaaacbaaaaaa", "aaaaaaaabcaaaaa", "aaaaaaabaaaaaaa",
+      "aaaaaaabcaaaaaa", "aaaaaaaaaabaaaa", "aaaaaaaaaabcaaa", "aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaacaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaddaaaaaa", "aaaaaadggdddaaa",
+      "aaaadfgggggddaa", "aaadfgggggggdaa", "aadfggggggggfda", "aadggfgggffggda",
+      "adfffffgffffffd", "dffeeefffffeeed", "deeefffeeeeeeed", "adeeeeeeeeeeeda",
+      "adeeeeeeeeeeeda", "addddeeeeeedaaa", "aaaaadddddaaaaa"
+    ],
+    enc:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaacaaaaaaaaaaa", "aaaabaaaaaaaaaa",
+      "aaaabcaaaaaaaaa", "aaaaaafcaaaaaaa", "aaafffggffccaaa", "aafgggfffffccaa",
+      "accfffffffcccca", "aaccccfccccccaa", "aaacccccccccaaa", "aaaaaaacaaaaaaa",
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+  },
+  abbey:{ pal:{a:'#4a5260', b:'#535c6b', c:'#5d6778', d:'#303a4a', e:'#6b7789', f:'#8a94a8', g:'#e8eef4'},
+    floor1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaabaaaaabaa", "aaaaaabaaaaabaa", "aaaacccaaaaabaa", "aaaaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbb", "aaaaaabaaaaabaa", "aaaaaabaaaaabaa", "aaaaaabaaaaabaa",
+      "bbbbbbbbbbbbbbb", "aaaaabaaaaabaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaadddaaaa", "aaaafffgggfdaaa", "aaaggggfffffdaa",
+      "aafffffffffffaa", "afgggggggfffffa", "ddddddddddddddd", "adeeeeeeeeeeeda",
+      "adeeeedddeeeeda", "adeeedddddeeeda", "adeeeddeddeeeda", "adeeeddeddeeeda",
+      "adeeeddeddeeeda", "adeeedddddeeeda", "addddddddddddda"
+    ],
+    floor2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaabaaaaabaaaa", "aaaabaaaaabaaaa", "aaaabaaaacccaaa", "aaaaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbb", "aaaabaaaaabaaaa", "aaaabaaaaabaaaa", "aaaabaaaaabaaaa",
+      "bbbbbbbbbbbbbbb", "aaabaaaaabaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaadddaaaa", "aaaafffgggfdaaa", "aaaggggfffffdaa",
+      "aafffffffffffaa", "afgggggggfffffa", "ddddddddddddddd", "adeeededeeeeeda",
+      "adeeededeeeeeda", "adeeededeeeeeda", "adeeededeeeeeda", "adeeeeeeeeeeeda",
+      "adfffffffffffda", "adeeeeeeeeeeeda", "addddddddddddda"
+    ],
+  },
+  crypt:{ pal:{a:'#2a3442', b:'#323e4d', c:'#3b4b5d', d:'#202838', e:'#3a4a5e', f:'#637d94', g:'#cfe6f4'},
+    floor1:[
+      "aaaaaaaaaaaaaaa", "abcaaaaaaaaaaaa", "aaabcaaaaaaaaaa", "aaaaabbaaaaaaaa",
+      "aaaaaaaaaaabcaa", "aaaaaaaaaaaabaa", "aaaaaaaabcaaaaa", "aaaaaaaaabbaaaa",
+      "aaaaaaaaaaaaaaa", "aaaaaaabcbaaaaa", "aaaaaaaaaaaaaaa", "aaaabcbbaaaaaaa",
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaadddddaaa", "aaaaaadddgdddaa", "aaaaadfggfffdaa",
+      "aaaaadeeeeeedaa", "aaaaadffffeedaa", "aaaaadeeeeeedaa", "aaadddddddddddd",
+      "aadddgddddddgdd", "adfggfffdfggfff", "adeeeeeedeeeeee", "adffffeedffffee",
+      "adeeeeeedeeeeee", "adddddddddddddd", "aaaaaaaaaaaaaaa"
+    ],
+    floor2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaabcbbaaa", "aaaaaaaaaaaaaaa",
+      "aaaaabcaaaaaaaa", "aaaaaaabcaaaaaa", "aaaaaaaaabbaaaa", "aaaabcaaaaaaaaa",
+      "aaaaabaaaaaaaaa", "abcaaaaaaaaaaaa", "aabbaaaaaaaaaaa", "aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaabcba", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall2:[
+      "aaaaaadddddaaaa", "aaaaadddgdddaaa", "aaaadfggfffdaaa", "aaaadeeeeeedaaa",
+      "aaaadffffeedaaa", "aaaadeeeeeedaaa", "aadddddddddddda", "adddgddddddgddd",
+      "dfggfffdfggfffd", "deeeeeedeeeeeed", "dffffeedffffeed", "deeeeeedeeeeeed",
+      "ddddddddddddddd", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    enc:[
+      "aaaaaaaaaaaaaaa", "abcaaaaaaaaaaaa", "aaabcaaaaaaaaaa", "aaaaabbaaaaaaaa",
+      "aaadaaaaaaabcaa", "aaaadaaafaaabaa", "aaaaadaabcafaaa", "aaaaaagaaffaaaa",
+      "aaaaaaaefaaaaaa", "aaaaaaaecgaaaaa", "aaaaaaaaeaaaaaa", "aaaabcbbeaaaaaa",
+      "aaaaaaaaeaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+  },
+  capital:{ pal:{a:'#3e3a34', b:'#454037', c:'#504a3e', d:'#2a262b', e:'#6b6254', f:'#a8843a', g:'#c0503a', h:'#8e8170'},
+    floor1:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaaaabaaaaabaa", "aaaaaabaaaaabaa", "aaaacccaaaaabaa", "aaaaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbb", "aaaaaabaaaaabaa", "aaaaaabaaaaabaa", "aaaaaabaaaaabaa",
+      "bbbbbbbbbbbbbbb", "aaaaabaaaaabaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "aaaaafffddddaaa", "aaaaffffffffdaa", "aaaffffffffffda",
+      "aaffffffffffffa", "adddddddddddddd", "aadeeeeedggeeda", "aadeeeeedggggda",
+      "aadeeeeedggeeda", "aadeeeeedeeeeda", "aadeeeedddeeeda", "aadeeeedddeeeda",
+      "aadeeeedddeeeda", "aadeeeedddeeeda", "aadddddddddddda"
+    ],
+    floor2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbb",
+      "aaaabaaaaabaaaa", "aaaabaaaaabaaaa", "aaaabaaaacccaaa", "aaaaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbb", "aaaabaaaaabaaaa", "aaaabaaaaabaaaa", "aaaabaaaaabaaaa",
+      "bbbbbbbbbbbbbbb", "aaabaaaaabaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall2:[
+      "aaaaaaaaaaaaaaa", "aaaaafffddddaaa", "aaaaffffffffdaa", "aaaffffffffffda",
+      "aaffffffffffffa", "adddddddddddddd", "aadedddeedddeda", "aadedddeedddeda",
+      "aadedddeedddeda", "aadhhhhhhhhhhda", "aadeeeedddeeeda", "aadeeeedddeeeda",
+      "aadeeeedddeeeda", "aadeeeedddeeeda", "aadddddddddddda"
+    ],
+  },
+  palace:{ pal:{a:'#2e2838', b:'#373044', c:'#41374d', d:'#211c2a', e:'#4a3a5e', f:'#79668b', g:'#8a2a3a', h:'#c0a040'},
+    floor1:[
+      "baaaaaabaaaaaab", "abaaaababaaaaba", "aabaabaaabaabaa", "aaabbaaaaabbaaa",
+      "aaabbaaaaabbaaa", "aabaabaaabaabaa", "abaaaacabaaaaba", "baaaaaabaaaaaab",
+      "abaaaababaaaaba", "aabaabaaabaabaa", "aaabbaaaaabbaaa", "aaabbaaaaabbaaa",
+      "aabaabaaabaabaa", "abaaaababaaaaba", "baaaaaabaaaaaab"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "ddddddddddddddd", "dfffffffffffffd", "dffdehhhhheffdd",
+      "dffdegggggeffdd", "dffdegggggeffdd", "dffdegggggeffdd", "dffdegggggeffdd",
+      "dffdegggggeffdd", "dffdeghghgeffdd", "dffdegghhgeffdd", "dffdeeghgeeffdd",
+      "dffdeeegeeeffdd", "dfffeeeeeeefffd", "ddddddddddddddd"
+    ],
+    floor2:[
+      "baaaaaabaaaaaab", "abaaaababaaaaba", "aabaabaaabaabaa", "aaabbaaaaabbaaa",
+      "aaabbaaaaabbaaa", "aabaabaaabaabaa", "abaaaababcaaaba", "baaaaaabaaaaaab",
+      "abaaaababaaaaba", "aabaabaaabaabaa", "aaabbaaaaabbaaa", "aaabbaaaaabbaaa",
+      "aabaabaaabaabaa", "abaaaababaaaaba", "baaaaaabaaaaaab"
+    ],
+    wall2:[
+      "aaaaaaaaaaaaaaa", "ddddddddddddddd", "dfffffffffffffd", "dffdeeeeeeeffdd",
+      "dffdeeeeeeeffdd", "dffdedddddeffdd", "dffdeeedeeeffdd", "dffdeeedeeeffdd",
+      "dffdeeedeeeffdd", "dffdeeedeeeffdd", "dffdeeedeeeffdd", "dffdfffffffffdd",
+      "dffdfffffffffdd", "dfffeeeeeeefffd", "ddddddddddddddd"
+    ],
+    enc:[
+      "baaaaaabaaaaaab", "abaaaababaaaaba", "aabaabaaabaabaa", "aaabbaaaaabbaaa",
+      "aaabbaaaaabbaaa", "aabaabaaaddddda", "abaaaacddddddda", "baaaaadddddddab",
+      "abaadddeedddaba", "aadddeedddaabaa", "addeedddaabbaaa", "aaadddaaaabbaaa",
+      "aabaabaaabaabaa", "abaaaababaaaaba", "baaaaaabaaaaaab"
+    ],
+  },
+  sealgrove:{ pal:{a:'#1c2a26', b:'#22342d', c:'#293e32', d:'#151f22', e:'#24403a', f:'#3e584b', g:'#9fe8c4'},
+    floor1:[
+      "aaaaaaaaaaaaaaa", "abaaaaaaaaaaaaa", "abbbbaaaaaaaaaa", "aaaacaaaaaaaaaa",
+      "aaaaaaaaaaabbaa", "aaaaaaaaaaaacaa", "aaaaaaaabbaaaaa", "aaaaaaaaacaaaaa",
+      "aaaaaaaaaaaaaaa", "aaaaaaabaaaaaaa", "aaaaaaabbaaaaaa", "aaaabaaaaaaaaaa",
+      "aaaabbaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall1:[
+      "aaaaaaaaaaaaaaa", "aadddddddddddaa", "aaadeeeeeeeddaa", "aaaddefeeeedaaa",
+      "aaaadefgeeedaaa", "aaaadefegedaaaa", "aaaadefegedaaaa", "aaaadefgeedaaaa",
+      "aaaadefeeeedaaa", "aaaadeeeeeedaaa", "aaaaeeeeeeedaaa", "aaddeeddeeeedaa",
+      "adddddddddeedda", "aadddddddddddda", "aaaaaaadaaaaaaa"
+    ],
+    floor2:[
+      "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaabaaaaaa", "aaaaaaaabbaaaaa",
+      "aaaaabaaaaaaaaa", "aaaaabbbbaaaaaa", "aaaaaaaacaaaaaa", "aaaabbaaaaaaaaa",
+      "aaaaacaaaaaaaaa", "abbaaaaaaaaaaaa", "aacaaaaaaaaaaaa", "aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaabaaa", "aaaaaaaaaaabbaa", "aaaaaaaaaaaaaaa"
+    ],
+    wall2:[
+      "aaaaaaaaaaaaaaa", "aadddddddddddaa", "aaadeeeeeeeddaa", "aaaddefeeeedaaa",
+      "aaaadefegeedaaa", "aaaadefeegdaaaa", "aaaadeefegdaaaa", "aaaadeefgedaaaa",
+      "aaaadeefeeedaaa", "aaaadeeeeeedaaa", "aaaaeeeeeeedaaa", "aaddeeddeeeedaa",
+      "adddddddddeedda", "aadddddddddddda", "aaaaaaadaaaaaaa"
+    ],
+    enc:[
+      "aaaaaaaaaaaaaaa", "abaaaaaaaaaaaaa", "abbbbaaaaaaaaaa", "aaaacaaaaaaaaaa",
+      "aaaaaaaaaaabbaa", "aaaaggaaaaaacaa", "aaafgfgabbaaaaa", "aaaafaaaacaaaaa",
+      "aaaaeaaaaaaaaaa", "aaaaaaabafgfaaa", "aaaaaaabbafaaaa", "aaaabaaaaaeaaaa",
+      "aaaabbaaaaaaaaa", "aaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaa"
+    ],
+  },
+},

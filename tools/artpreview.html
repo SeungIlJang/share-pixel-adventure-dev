@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>art preview</title><body style="margin:0;background:#0b0b12"><canvas id="c"></canvas>
+<script src="../data/art.js"></script><script>
+const q=new URLSearchParams(location.search), tbl=q.get('t')||'enemyPx', S=+(q.get('s')||3), c=document.getElementById('c'), g=c.getContext('2d');
+function draw(rows,pal,x,y,s){ for(let j=0;j<rows.length;j++) for(let i=0;i<rows[j].length;i++){ const col=pal[rows[j][i]]; if(col){ g.fillStyle=col; g.fillRect(x+i*s,y+j*s,s,s); } } }
+const items=[]; const T=ART[tbl];
+for(const id in T){ const s=T[id];
+  if(tbl==='heroPx'){ items.push([id,s.rows,s.pal]); items.push([id+' B',s.battle,s.pal]); if(s.act) items.push([id+' A',s.act,s.pal]); }
+  else if(tbl==='tilePx'){ for(const k in s) if(k!=='pal') items.push([id+'.'+k,s[k],s.pal]); }
+  else if(tbl==='fxPx'||tbl==='scenePx'){ s.frames.forEach((f,i)=>items.push([id+'#'+(i+1),f,s.pal])); }
+  else items.push([id,s.rows,s.pal]); }
+const only=q.get('only'); const list=only?items.filter(it=>it[0].indexOf(only)===0):items;
+const cw=Math.max(...list.map(it=>Math.max(...it[1].map(r=>r.length))))*S+10, ch=Math.max(...list.map(it=>it[1].length))*S+16, cols=+(q.get('cols')||Math.max(1,Math.floor(1000/cw)));
+c.width=cols*cw+8; c.height=Math.ceil(list.length/cols)*ch+8; g.fillStyle=q.get('bg')||'#15151f'; g.fillRect(0,0,c.width,c.height);
+list.forEach((it,k)=>{ const x=6+(k%cols)*cw, y=6+Math.floor(k/cols)*ch; draw(it[1],it[2],x,y+11,S); g.fillStyle='#9aa'; g.font='9px sans-serif'; g.fillText(it[0],x,y+8); });
+</script>

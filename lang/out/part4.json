@@ -1,0 +1,982 @@
+{
+ "10172921": {
+  "en": "This year is my turn, yet you came first. It cannot be good news.",
+  "ja": "今年は我の番だが、お前たちが先に来たか。良い知らせではあるまい。"
+ },
+ "10947453": {
+  "en": "…You can't take a whale in one go. You follow it till it's out of breath. I meant to do that to you too.",
+  "ja": "…鯨は一度じゃ獲れない。息が切れるまで追うんだ。あんたたちにもそうするつもりだった。"
+ },
+ "11164309": {
+  "en": "It does not breathe. Yet it is not cold. One step from an evening three hundred years ago still stands here.",
+  "ja": "息はしていない。だが冷たくもない。三百年前のある夕暮れの一歩が、そのままここに立っている。"
+ },
+ "22434648": {
+  "en": "The Yard Merchant ◇ sells Starfrost gear. There is an Altar ✦ too. East ▣ lies the blizzard that never stops.",
+  "ja": "銛場の商人 ◇ が星霜の武具を売っている。祭壇 ✦ もある。東 ▣ はやまない吹雪だ。"
+ },
+ "22562646": {
+  "en": "They say one thing in here never stilled. As a kid I thought it was just a scary story.",
+  "ja": "この中に、止まらなかったものが一つあるって。小さい頃は怖い話だと思ってた。"
+ },
+ "32843776": {
+  "en": "— Chapter 6 \"Windwall\" —",
+  "ja": "— 第6章「風壁」 —"
+ },
+ "40442538": {
+  "en": "Stilled Land Shore. Snowflakes hang fixed in the air. A crow is caught with its wings spread. By the road stands a person, stilled in mid-stride.",
+  "ja": "止まった地の岸辺。雪片が宙に刺さっている。カラスが翼を広げたまま掛かっている。道端に、歩く途中で止まった人が立っている。"
+ },
+ "42323160": {
+  "en": "They're stilled. Some ships are from forty years ago, some from two hundred. Here you cross from deck to deck.",
+  "ja": "止まってるんだ。四十年前の船も、二百年前の船もある。ここは甲板から甲板へ渡っていく。"
+ },
+ "78370563": {
+  "en": "Basic attacks also pierce one adjacent enemy (half damage)",
+  "ja": "通常攻撃が隣の敵1体も一緒に突く(半分のダメージ)"
+ },
+ "89100265": {
+  "en": "Single ×1 +Slow 3 turns",
+  "ja": "単体 ×1 +3ターン鈍化"
+ },
+ "91060652": {
+  "en": "A little blue pools inside the lantern. The masked one shuts it and leads the hound on to the next person.",
+  "ja": "灯籠の中に青いものが少したまる。仮面の者は灯籠を閉じ、猟犬を引いて次の人へ向かう。"
+ },
+ "80a10fc8": {
+  "en": "Crack — the thin ice gave way! You fell into the icy water and crawled back out. (Party takes HP damage)",
+  "ja": "バキッ — 薄い氷が割れた！ 氷水に落ちて、はい上がった。(全員HPダメージ)"
+ },
+ "a3736663": {
+  "en": "I hear that harpoon was for catching fish. Are we the first people you've pointed it at?",
+  "ja": "その銛、魚を獲るやつなんだって？ 人に向けたのはオレたちが初めて？"
+ },
+ "6e57ba4b": {
+  "en": "The first. Hopefully the last.",
+  "ja": "初めて。最後だといいけど。"
+ },
+ "74f69790": {
+  "en": "You hit hard. My arm's still numb.",
+  "ja": "強かったな。腕がまだしびれてるよ。"
+ },
+ "8d307d61": {
+  "en": "Then we were whales that weren't out of breath yet.",
+  "ja": "では、わたしたちは息の切れていない鯨だったんですね。"
+ },
+ "fc972753": {
+  "en": "You're funny people. I didn't know the ones who lit that light were like this.",
+  "ja": "おかしな連中。あの光を灯したのがこんな人たちだなんて知らなかった。"
+ },
+ "78c3732d": {
+  "en": "The Lord won't put out the lighthouses. Of course not. He waited three hundred years to light that fire.",
+  "ja": "君主は灯台を消さないって。当然だよ。三百年待って、やっと灯した火だから。"
+ },
+ "5eee3aa7": {
+  "en": "Even if that fire is unraveling my little brother?",
+  "ja": "その火のせいで、あたしの弟がほどけていても？"
+ },
+ "cadff232": {
+  "en": "…That's what I don't know, so I'm going. Our ancestor shut the gate without even looking at the other side.",
+  "ja": "…それが分からないから行くんだ。僕らの先祖は向こう側を見もせずに門を閉じた。"
+ },
+ "9e48f167": {
+  "en": "I've seen three hundred years' worth of that price. So this time, I'll look first and then decide.",
+  "ja": "僕はその代価を三百年分見た。だから今度は、見てから決める。"
+ },
+ "b9067a4b": {
+  "en": "And if he still won't put it out after you've looked?",
+  "ja": "見たあとでも消さないと言ったら？"
+ },
+ "e249ec44": {
+  "en": "Then we'll stay with you until we find another way. That much I can promise.",
+  "ja": "その時は別の道が見つかるまで一緒にいる。それは約束できるよ。"
+ },
+ "c7b19c98": {
+  "en": "What we saw at the fleet… They were taking something out of the stilled people.",
+  "ja": "船団で見たもの…止まった人から何かを抜き取っていました。"
+ },
+ "b07da360": {
+  "en": "They're the Collector's hands. I was taught they \"tend them so they don't unravel.\" The Chancellor's words.",
+  "ja": "収集官の働き手だ。「ほどけないよう世話をする」と教わった。宰相様のお言葉で。"
+ },
+ "b54950f2": {
+  "en": "Caretakers who drag hounds around with them?",
+  "ja": "世話する奴らが猟犬を連れ歩くのか？"
+ },
+ "536fa54a": {
+  "en": "…That bothers me too. If it's care, why do it in hiding?",
+  "ja": "…あたしもそこが引っかかる。世話なら、なんで隠れてやるの。"
+ },
+ "fa72b5e4": {
+  "en": "Who is the Chancellor?",
+  "ja": "宰相って誰？"
+ },
+ "8126c9de": {
+  "en": "Lord Kalik. He has served at the Starkeeper's side for three hundred years. No one in our land doubts him.",
+  "ja": "カリク様。星守り様のそばで三百年仕えた方。あの地であの方を疑う人はいない。"
+ },
+ "8d9b271d": {
+  "en": "Three hundred years, huh. We're a little sick of that number.",
+  "ja": "三百年ね。その数字、オレたちちょっと飽きてるんだけど。"
+ },
+ "28eeea13": {
+  "en": "Look around the Frozen Pier ▣ east of Port Salena",
+  "ja": "サレナ港の東 ▣ 凍りついた埠頭を調べよう"
+ },
+ "aa474382": {
+  "en": "At the pier's end ▣ check where the blue light struck on Stilled Beacon Isle",
+  "ja": "埠頭の先 ▣ 止まった灯台島で青い光が届いた場所を確かめよう"
+ },
+ "32b27a8b": {
+  "en": "Take the Waterway ▣ south of Port Salena to the Oath Court and tell the Shadow Lord",
+  "ja": "サレナ港の南 ▣ 水路で約束の庭へ行き、影の君主に知らせよう"
+ },
+ "5523d70c": {
+  "en": "From the pier's end ▣ pass Cape Village \"Last Tide\" and cross the Stilled Fleet on the Ice Sea",
+  "ja": "埠頭の先 ▣ 岬の村「しまい潮」を抜け、氷の海の止まった船団を越えよう"
+ },
+ "07b3621c": {
+  "en": "Gear up at Harpoon Yard, then break through the Windwall ▣ in the blizzard",
+  "ja": "銛場で支度して、吹雪の中 ▣ 風壁を突破しよう"
+ },
+ "d90fd9a1": {
+  "en": "Defeat the Collector guarding Sea's End Gateway",
+  "ja": "海の果ての関門を守る収集官を倒そう"
+ },
+ "84d9beda": {
+  "en": "Beyond the Gateway ▣ climb onto Stilled Land Shore",
+  "ja": "関門の向こう ▣ 止まった地の岸辺に上がろう"
+ },
+ "3c30f8c2": {
+  "en": "Fights from a spear's length back — damage taken reduced by 10%",
+  "ja": "槍の長さだけ下がって戦う — 受けるダメージ10%減少"
+ },
+ "064c17d7": {
+  "en": "Skewer damage to adjacent enemies rises from half to 3/4",
+  "ja": "貫きで隣の敵に与えるダメージが半分から4分の3に"
+ },
+ "2a29bcf7": {
+  "en": "'s Piercing Spear!",
+  "ja": "の貫く槍！"
+ },
+ "875e070e": {
+  "en": "Single ×1.3 +adjacent ×0.8",
+  "ja": "単体 ×1.3 +両隣 ×0.8"
+ },
+ "3a8dddbf": {
+  "en": "'s Brace Spear!",
+  "ja": "の槍構え！"
+ },
+ "b94bd23b": {
+  "en": "Always strikes back when hit",
+  "ja": "攻撃を受けると必ず突き返す"
+ },
+ "aa00f793": {
+  "en": "'s Ankle Hook!",
+  "ja": "の足払い！"
+ },
+ "56c5a828": {
+  "en": "'s Spin Thrust!",
+  "ja": "の回転突き！"
+ },
+ "e067dcd1": {
+  "en": "All enemies ×1.1",
+  "ja": "敵全体 ×1.1"
+ },
+ "b8a02ad6": {
+  "en": "'s Harpoon Throw!",
+  "ja": "の銛投げ！"
+ },
+ "e7c80520": {
+  "en": "Single ×2.4 +Stun 25%",
+  "ja": "単体 ×2.4 +気絶 25%"
+ },
+ "bad688a2": {
+  "en": "That young lady who walked in over the ice, she's going with you? …There's no telling how the world turns.",
+  "ja": "氷の上を歩いてきたあの娘さん、あなた方と一緒に行くのですか？ …世の中わからんものですな。"
+ },
+ "8f910e63": {
+  "en": "We can't launch a ship. If you need a waterway, go south ▣. An Apostle from the other side has linked the way.",
+  "ja": "船は出せません。水路が要るなら南 ▣ へ行きなされ。向こう側から来た使徒が道をつないでくれた。"
+ },
+ "9641d626": {
+  "en": "It was three months ago. A blue light began to flicker in the northern sky, and the sea turned like that wherever it touched.",
+  "ja": "三月前です。北の空に青い光がまたたき始めて、その光が届いた海からああなったのです。"
+ },
+ "a8a5d842": {
+  "en": "It didn't freeze from cold. Touch it and it's lukewarm. It simply — stilled.",
+  "ja": "冷えて凍ったのではない。手を当てるとぬるいのです。ただ — 止まったのです。"
+ },
+ "cd7827a0": {
+  "en": "The Beacon Isle at the pier's end stilled first. The lighthouse keeper is still inside. I can't say if he's even alive.",
+  "ja": "埠頭の先の灯台島が最初に止まりました。灯台守がまだ中におります。生きているのかもわかりません。"
+ },
+ "73a204d1": {
+  "en": "I cast my net and it caught in midair. Just as I threw it. Forty years of fishing and I've never seen the like.",
+  "ja": "網を投げたら、網が宙に掛かった。投げた形のままじゃ。四十年漁をして初めて見たわい。"
+ },
+ "b67dbd12": {
+  "en": "Strange thing is, the fish in it won't rot. Three months and they're just the same. Good or bad, I can't tell.",
+  "ja": "妙なのは、中の魚が腐らんことじゃ。三月たってもそのまま。良いのやら悪いのやら。"
+ },
+ "3db947c7": {
+  "en": "With no ships sailing, business is terrible. A year since the lighthouses were lit, and life was finally getting better.",
+  "ja": "船が出せなくて商売になりません。灯台が灯って一年、やっと暮らしが楽になったところなのに。"
+ },
+ "a73ad161": {
+  "en": "Still, seeing the three lighthouses on the other side at night puts my heart at ease. All but the fourth one.",
+  "ja": "それでも夜に向こう側の灯台が三つ見えるとほっとします。四つ目だけは別ですけど。"
+ },
+ "0e6de4ac": {
+  "en": "The southern Waterway leads to the other side. First, check where the blue light struck on the Beacon Isle at the pier's end.",
+  "ja": "南の水路は向こう側へ続いている。まず埠頭の先の灯台島で、青い光が届いた場所を確かめよう。"
+ },
+ "7708d81e": {
+  "en": "The ice road to the northern Cape. But first the Lord must be told — by the Waterway ▣ south of Port Salena.",
+  "ja": "北の岬へ向かう氷の道だ。その前に君主に知らせねばならない — サレナ港の南 ▣ 水路で。"
+ },
+ "b3582e1e": {
+  "en": "A chancellor. The one who serves at your side for three hundred years deceives the deepest. …Though it is hardly my place to say.",
+  "ja": "宰相か。三百年そばに仕えた者こそ、最も深く欺くものだ。…我が言えたことではないがな。"
+ },
+ "04104032": {
+  "en": "The lighthouses stay lit. But — go and see. If another is paying the price for my people regaining their faces, I too must know.",
+  "ja": "灯台は消さぬ。だが — 行って見てこい。我が民が顔を取り戻した代価を、他の誰かが払っているなら我も知らねばならぬ。"
+ },
+ "e9bdbb89": {
+  "en": "Child of the sage. Do not repeat the reckoning your ancestor and I once made.",
+  "ja": "賢者の子よ。お前の先祖と我がした勘定を、お前たちは繰り返すな。"
+ },
+ "a12ff0ee": {
+  "en": "I linked the waterway to Salena. Where there's a flood tide, there has to be an ebb.",
+  "ja": "サレナへの水路はオレがつないだ。満ち潮があれば引き潮もなくちゃな。"
+ },
+ "dc3498fc": {
+  "en": "Even I can't cross the northern sea. The water doesn't flow. Stilled water won't listen to me.",
+  "ja": "北の海はオレも渡れない。水が流れないんだ。止まった水は言うことを聞かない。"
+ },
+ "98e250c5": {
+  "en": "The Court has grown bright. A year ago I couldn't see my own hand; now I can see the lines of my palm.",
+  "ja": "庭が明るくなりました。一年前は自分の手も見えなかったのに、今は手相まで見えます。"
+ },
+ "0da00954": {
+  "en": "So talk of putting out that fire — forgive me, just hearing it makes my hands shake.",
+  "ja": "だからあの火を消せという話は — すみません、聞くだけで手が震えます。"
+ },
+ "ec656d00": {
+  "en": "You crossed the fleet? The ship my father sailed on forty years ago is there. …Was it sound? It would be. It's stilled.",
+  "ja": "船団を越えたと？ 四十年前に親父が乗った船があそこにある。…無事だったか。そうだろうな。止まっておるのだから。"
+ },
+ "1e74c0c2": {
+  "en": "This is the end of the water. Beyond here it's all ice. No, not even ice. A stilled sea.",
+  "ja": "ここが水の果てじゃ。この先はすべて氷。いや、氷でもない。止まった海じゃ。"
+ },
+ "0ba1793f": {
+  "en": "It was always so. But its edge used to creep a hand's width closer each year; this year it reached the harbor in three months.",
+  "ja": "昔からそうじゃった。ただその端は年に一手幅ずつ寄ってきたのに、今年は三月で港まで行った。"
+ },
+ "727e164b": {
+  "en": "Ships stand in the middle of the sea. We call it the \"Stilled Fleet.\" Of those who went beyond — that young lady is the first to return.",
+  "ja": "海の真ん中に船が立っておる。「止まった船団」と呼ぶ。その先へ行った者で — 戻ったのはあの娘が初めてじゃ。"
+ },
+ "e3931a80": {
+  "en": "Watch the color when you walk on the ice. White is solid; bluish is thin. Fall in and you'll be chilled to the bone.",
+  "ja": "氷の上を歩く時は色を見て。白い所は固くて、青っぽい所は薄いの。落ちたら骨までしみますよ。"
+ },
+ "e3534bd8": {
+  "en": "Sana told me nobody grows old over there. When I said I envied that, she got angry.",
+  "ja": "サナが言ってたんです。向こうでは誰も年を取らないって。うらやましがったら怒られました。"
+ },
+ "a09e954c": {
+  "en": "So you broke through the Windwall. Sana, even your father couldn't do that.",
+  "ja": "風壁を抜けたか。サナ、お前の親父にもできなかったことだ。"
+ },
+ "9dee2757": {
+  "en": "The Chancellor's honored Collector is at the Gateway. …Though I no longer know whether \"honored\" is the word.",
+  "ja": "関門には宰相様の収集官がおられる。…「おられる」と言うべきか、もうわしにもわからんが。"
+ },
+ "fbb8ec7f": {
+  "en": "Sana. You've come back. Bringing the people who carry the fire you went to put out.",
+  "ja": "サナ。戻ったか。消しに行った火を持つ者たちを連れて。"
+ },
+ "cfd7e5cb": {
+  "en": "I'm not blaming you. From your eyes, you saw something. At the fleet.",
+  "ja": "責めているのではない。その目、何か見たようだな。船団で。"
+ },
+ "63f3d694": {
+  "en": "We live at the very edge of the Stilled Land. The starlight is thin, so we age little by little. That's why the Chancellor calls us \"leaking vessels.\"",
+  "ja": "わしらは止まった地の端に住む。星の光が薄く、少しずつ老いる。だから宰相様はわしらを「漏れる器」と呼ばれる。"
+ },
+ "3540756f": {
+  "en": "The blizzard ahead has never once let up. Maps are no use. You can't see an inch in front of you.",
+  "ja": "この先は吹雪が一度もやんだことがない。地図なんて役に立たん。一寸先も見えんからな。"
+ },
+ "fced577c": {
+  "en": "There's a Whale Graveyard in the blizzard. A great whale stilled there, nothing left but bone. They say just one thing inside never stilled.",
+  "ja": "吹雪の中に鯨の墓場がある。大鯨が止まって骨だけ残った所だ。中に一つだけ、止まらなかったものがあるそうな。"
+ },
+ "a232bf58": {
+  "en": "Sana's little brother is across the way in First Frost. He was my age, but I grew up and he stayed the same.",
+  "ja": "サナお姉ちゃんの弟は向こうの初霜の村にいるの。同い年だったのに、わたしは大きくなって、あの子はそのまま。"
+ },
+ "e394c9ed": {
+  "en": "But they say he's unraveling lately. When you unravel… you age all at once. Three hundred years' worth.",
+  "ja": "でも最近あの子がほどけてるって。ほどけると…一気に年を取るんだって。三百年分。"
+ },
+ "689fd6e3": {
+  "en": "Blizzard — the map cannot be seen",
+  "ja": "吹雪 — 地図が見えない"
+ },
+ "148b5759": {
+  "en": "A person stilled in mid-stride. One foot is forward, a hand half-raised as if calling to someone. The eyes are open.",
+  "ja": "歩く途中で止まった人。片足が前に出て、手は誰かを呼びかけた形のままだ。目は開いている。"
+ },
+ "1520a470": {
+  "en": "— Season 2 \"The Fallen Lights\" · Part 1 \"The Answering Light\" —",
+  "ja": "— シーズン2「落ちた光たち」 · 第1部「答える光」 —"
+ },
+ "2a46073e": {
+  "en": "A year since the Seals became lighthouses. At night, three lighthouses flicker in the far sky as if breathing.",
+  "ja": "封印が灯台になって一年。夜には向こう側の空で、三つの灯台が息をするようにまたたく。"
+ },
+ "84a8871f": {
+  "en": "And for three months now — at the edge of the northern sky, a fourth light has flickered along with them. A cold, blue light.",
+  "ja": "そして三月前から — 北の空の果てで、四つ目の光が共にまたたき始めた。冷たく青い光が。"
+ },
+ "f65d5f19": {
+  "en": "Port Salena. Summoned by an urgent letter from the Harbor Officer, the party stands in the harbor again after a year.",
+  "ja": "サレナ港。港の役人の急ぎの手紙を受け、一行は一年ぶりに再び港に立った。"
+ },
+ "c42c6486": {
+  "en": "…What's wrong with the sea?",
+  "ja": "…海、どうなってんだ。"
+ },
+ "b0e1f58d": {
+  "en": "The sea offshore is frozen. Waves hold the shape of their half-risen swell. A gull hangs stilled in the air, wings spread.",
+  "ja": "沖が凍っている。波がせり上がりかけた形のままだ。カモメが一羽、翼を広げたまま宙に止まっている。"
+ },
+ "1bee8b2f": {
+  "en": "It isn't ice. It didn't freeze from cold — it stilled. Only where that blue light touched.",
+  "ja": "氷じゃない。冷えて凍ったんじゃなく — 止まったんだ。あの青い光が届いた所だけ。"
+ },
+ "d717530b": {
+  "en": "What about the harbor folk? Is anyone hurt?",
+  "ja": "港の人たちは？ けがをした人はいないんですか？"
+ },
+ "a76995ad": {
+  "en": "Let's ask. And we should go all the way to the end of the pier.",
+  "ja": "聞いてみよう。それと、埠頭の先まで行ってみないと。"
+ },
+ "b99e7393": {
+  "en": "— Chapter 1 \"The Frozen Harbor\" —",
+  "ja": "— 第1章「凍りついた港」 —"
+ },
+ "65b1bb0c": {
+  "en": "Talk to the harbor folk, then head out to the Frozen Pier ▣ to the east. There is a Merchant ◇ and an Altar ✦ too.",
+  "ja": "港の人々と話し、東 ▣ 凍りついた埠頭へ出てみよう。商人 ◇ と祭壇 ✦ もある。"
+ },
+ "ab4f1946": {
+  "en": "Frozen Pier — waves stand halted halfway over the pier. You can walk between them. Every drop of spray hangs fixed in the air.",
+  "ja": "凍りついた埠頭 — 波が埠頭を越えかけたまま立っている。その間を歩ける。しぶきの一粒一粒が宙に刺さっている。"
+ },
+ "824f2152": {
+  "en": "May I touch it? …It's true. It's lukewarm.",
+  "ja": "触ってもいいですか？ …本当ですね。ぬるいです。"
+ },
+ "6eb55965": {
+  "en": "It's not like a Seal. A Seal locked things in. This doesn't even do that. It just holds them back from the next moment.",
+  "ja": "封印とは違う。封印は閉じ込めるものだった。これは閉じ込めもしない。ただ次の瞬間へ進めないよう捕まえてる。"
+ },
+ "8c6225fc": {
+  "en": "Something's moving among the stilled things. What is that?",
+  "ja": "止まったものの中に動いてるのがいる。あれ何だ。"
+ },
+ "a9a2fd3d": {
+  "en": "Bluish ice (▲) is thin — step on it and it gives way. The pier's end ▣ is the way to the Beacon Isle.",
+  "ja": "青っぽい氷(▲)は薄い — 踏むと割れる。埠頭の先 ▣ が灯台島への道だ。"
+ },
+ "169b9654": {
+  "en": "The end of the pier. Before the bridge to the Beacon Isle, something the size of a house is crouching.",
+  "ja": "埠頭の先。灯台島へ渡る橋の前に、家ほどもあるものがうずくまっている。"
+ },
+ "5420c350": {
+  "en": "An Ice Crab. One claw grips a frozen anchor, and chunks of broken pier are lodged in its shell.",
+  "ja": "氷ガニだ。片方のはさみに凍った錨を握り、甲羅には壊れた埠頭のかけらが刺さっている。"
+ },
+ "6456c132": {
+  "en": "The only thing in a stilled sea that didn't still. Lucky or unlucky, who knows.",
+  "ja": "止まった海でこいつだけ止まらなかったのか。運がいいんだか悪いんだか。"
+ },
+ "f5031f3c": {
+  "en": "It doesn't look like it'll move aside. Here we go!",
+  "ja": "どいてくれそうにないな。行くぞ！"
+ },
+ "a624dd80": {
+  "en": "The Big Ice Crab flips over. The anchor it held drops toward the ice — and stills in midair, half-fallen.",
+  "ja": "大氷ガニがひっくり返る。握っていた錨が氷の上に落ち — 落ちかけたまま宙で止まる。"
+ },
+ "96a71310": {
+  "en": "Did you see that anchor just now? The blue light is still reaching here. From the Beacon Isle.",
+  "ja": "見た？ 今の錨。青い光が今も届いてる。あの灯台島の方から。"
+ },
+ "61d7f87a": {
+  "en": "They said the lighthouse keeper is still inside. Let's hurry.",
+  "ja": "灯台守さんがまだ中にいらっしゃるそうです。急ぎましょう。"
+ },
+ "f5b031d2": {
+  "en": "Cross the bridge ▣ and enter Stilled Beacon Isle.",
+  "ja": "橋を渡って ▣ 止まった灯台島へ入ろう。"
+ },
+ "dbca9579": {
+  "en": "— Chapter 2 \"Stilled Beacon Isle\" —",
+  "ja": "— 第2章「止まった灯台島」 —"
+ },
+ "2dfe4361": {
+  "en": "Stilled Beacon Isle — the lighthouse is stilled with its lamp lit. The beam hangs right where it stopped mid-turn.",
+  "ja": "止まった灯台島 — 灯台の火が灯ったまま止まっている。光の筋が回りかけた位置にそのまま掛かっている。"
+ },
+ "f16ddf73": {
+  "en": "There are two old switches (○). Press both and the door (▦) to the lamp room should open.",
+  "ja": "古いスイッチ(○)が二つある。両方押せば灯室への扉(▦)が開くはずだ。"
+ },
+ "c95cfb91": {
+  "en": "Someone got here first. There are footprints — on the ice. They walked in from the sea.",
+  "ja": "誰か先に来てる。足跡がある — 氷の上に。海の方から歩いてきた足跡だ。"
+ },
+ "26b90d6b": {
+  "en": "The lamp room. The old lighthouse keeper is stilled, a hand reaching for the lamp. Before him — someone stands.",
+  "ja": "灯室。灯台守の老人が灯火に手を伸ばしたまま止まっている。その前に — 誰かが立っている。"
+ },
+ "ee9949d9": {
+  "en": "A young woman, fur hood thrown back. She holds a harpoon taller than herself, a thick braid hanging down her back.",
+  "ja": "毛皮の頭巾を後ろへ下げた若い女。背丈より長い銛を持ち、背には太く編んだ髪が垂れている。"
+ },
+ "b0d2f1ac": {
+  "en": "So it's you. The ones who lit that light.",
+  "ja": "あんたたちか。あの光を灯したのは。"
+ },
+ "32a299b6": {
+  "en": "Who are you? Did you do this to him?",
+  "ja": "お前は誰だ。この人をこうしたのはお前か？"
+ },
+ "2884d3d9": {
+  "en": "He's only stilled. Stilled isn't dead. The whole land I live in has been like this for three hundred years.",
+  "ja": "この人は止まっただけ。止まるのは死ぬことじゃない。あたしの住む地は三百年ずっと全部こうだ。"
+ },
+ "4fcd0ace": {
+  "en": "Dying is — when you unravel. Since your light reached us, my people have been unraveling. Aging three hundred years all at once.",
+  "ja": "死ぬのは — ほどける時だ。あんたたちの光が届いてから、あたしの地の人がほどけてる。一気に三百年老いながら。"
+ },
+ "e985921b": {
+  "en": "Our light… did that to people?",
+  "ja": "わたしたちの光が…人をですか？"
+ },
+ "2850d01a": {
+  "en": "Sana. Harpooner of the Ice Sea. I walked three months to get here. I didn't come to ask a favor.",
+  "ja": "サナ。氷の海の銛打ち。三月歩いて来た。頼みに来たんじゃない。"
+ },
+ "0c3e0796": {
+  "en": "Put out the lighthouses. All three. If you won't — I'll make you.",
+  "ja": "灯台を消して。三つとも。消さないなら — 消させる。"
+ },
+ "2dad9c6b": {
+  "en": "The harpoon sticks in the ice floor. Even down on one knee, Sana does not let go of the shaft.",
+  "ja": "銛が氷の床に突き立つ。サナは片ひざをついても柄を放さない。"
+ },
+ "dd0b41f1": {
+  "en": "…Keep going. I can still stand.",
+  "ja": "…続けて。まだ立てる。"
+ },
+ "06851fbc": {
+  "en": "Let's stop. You didn't come to kill us. You never once aimed for a vital spot.",
+  "ja": "もうやめよう。お前は俺たちを殺しに来たんじゃないだろ。急所は一度も狙わなかった。"
+ },
+ "70d7ebd1": {
+  "en": "…You don't chase a whale to kill it. You chase it until it tires.",
+  "ja": "…鯨は殺すために追うんじゃない。疲れるまで追うんだ。"
+ },
+ "e0b3c747": {
+  "en": "Sana. If the lighthouses go out, the people of the other side lose their faces again. As they did for three hundred years.",
+  "ja": "サナ。灯台を消せば、向こう側の人たちがまた顔を失う。三百年そうだったように。"
+ },
+ "1e7082bc": {
+  "en": "I know. The Chancellor's edict said it all. \"The far light is killing us. Put it out.\" So it's a choice. Your people, or ours.",
+  "ja": "知ってる。宰相様の布告に全部書いてあった。「向こうの光が我らを殺す。消せ。」つまり選べってこと。あんたたちの人か、あたしたちの人か。"
+ },
+ "24d0eb0d": {
+  "en": "That reckoning went wrong once before. Our ancestor made it without even looking.",
+  "ja": "その勘定は一度間違ったことがある。僕らの先祖が見もせずにしたから。"
+ },
+ "7f41a6cb": {
+  "en": "So this time I'll go and see. Your land. What unraveling means. Whether it's truly our light.",
+  "ja": "だから今度は行って見る。君の地を。ほどけるとは何かを。本当に僕らの光のせいなのかを。"
+ },
+ "851df2bf": {
+  "en": "…Go and see. Across the Ice Sea? My little brother is there. It's no place for sightseeing.",
+  "ja": "…行って見るって。氷の海を渡って？ あそこはあたしの弟がいる所だ。見物に行く所じゃない。"
+ },
+ "3c53b7cf": {
+  "en": "It isn't sightseeing. We may be able to heal your brother. If we can't — then take up your harpoon again.",
+  "ja": "見物ではありません。弟さんをわたしたちが治せるかもしれません。治せなければ — その時また銛を取ってください。"
+ },
+ "5acee83b": {
+  "en": "Sana says nothing for a long while. Then she pulls the harpoon free and shoulders it.",
+  "ja": "サナは長いこと黙っている。やがて銛を抜いて肩に担ぐ。"
+ },
+ "a5c7da27": {
+  "en": "I know the way. Without me you can't even cross the fleet. …Follow me. But keep your eyes wide open and look.",
+  "ja": "道はあたしが知ってる。あたしなしじゃ船団も越えられない。…ついて来て。その代わり、目を開けてちゃんと見て。"
+ },
+ "8bf5e7fc": {
+  "en": "Sana joined the party! Lancer — her basic attack also pierces an adjacent enemy. Now five fight together.",
+  "ja": "サナが仲間になった！ 槍使い — 通常攻撃が隣の敵も一緒に突く。これからは五人で戦う。"
+ },
+ "29013cc2": {
+  "en": "— Chapter 3 \"The One with the Harpoon\" —",
+  "ja": "— 第3章「銛を持つ人」 —"
+ },
+ "29eb687e": {
+  "en": "We have to tell the Lord before we leave. This is about the lighthouses on the other side.",
+  "ja": "出発の前に君主に知らせないと。向こう側の灯台の話だからな。"
+ },
+ "5e7f4207": {
+  "en": "The Waterway ▣ south of Port Salena leads to the Oath Court.",
+  "ja": "サレナ港の南 ▣ 水路が約束の庭へ続いている。"
+ },
+ "7df6b6b9": {
+  "en": "— Chapter 4 \"The Fire Left Burning\" —",
+  "ja": "— 第4章「消さない火」 —"
+ },
+ "c10db9b9": {
+  "en": "The Oath Court. Brighter than a year ago. Light now pools in the three bowl patterns on the stone floor.",
+  "ja": "約束の庭。一年前より明るい。石床の三つの器の紋様に、今は光がたまっている。"
+ },
+ "24c8c006": {
+  "en": "The Source flows well. Yet your faces say otherwise.",
+  "ja": "根源はよく流れている。だがお前たちの顔はそうではないな。"
+ },
+ "a744208c": {
+  "en": "There is one more fallen light in the north. They say the people of that land are dying because of our lighthouses.",
+  "ja": "北に落ちた光がもう一つあります。その地の人たちが、僕らの灯台のせいで死にかけているそうです。"
+ },
+ "60e6afe5": {
+  "en": "Sana steps forward. She looks the Lord straight in the eye.",
+  "ja": "サナが前へ出る。君主をまっすぐ見る。"
+ },
+ "594335ab": {
+  "en": "You're the master of that fire? Then I'll say it to you. Put it out.",
+  "ja": "あんたがあの火の主？ ならあんたに言う。消して。"
+ },
+ "e6607699": {
+  "en": "…It is like seeing myself three hundred years ago. I said the same. At the door of the sage's house.",
+  "ja": "…三百年前の我を見るようだ。我もそう言った。賢者の家の戸口で。"
+ },
+ "f1781086": {
+  "en": "The answer is the same, harpooner. It stays lit. My people saw the lines of their own palms only a year ago.",
+  "ja": "答えは同じだ、銛打ちよ。消さぬ。我が民は一年前にようやく己の手相を見たのだ。"
+ },
+ "0bc753cd": {
+  "en": "Then what about my brother.",
+  "ja": "じゃあ、あたしの弟は。"
+ },
+ "d636588b": {
+  "en": "That is why I ask. Is it truly this fire? Did you see it with your own eyes, or did someone tell you so?",
+  "ja": "だから問う。まことにこの火のせいか。お前はそれを己の目で見たのか、それとも誰かがそう告げたのか。"
+ },
+ "520ee604": {
+  "en": "…It was in the Chancellor's edict.",
+  "ja": "…宰相様の布告に。"
+ },
+ "19d94d41": {
+  "en": "For three hundred years I lived on the words \"the other side stole our light.\" Half was true; half was what I wished to hear.",
+  "ja": "我は三百年、「向こう側が我らの光を盗んだ」という言葉だけを聞いて生きた。半分は正しく、半分は我が聞きたい言葉だった。"
+ },
+ "665aa37a": {
+  "en": "Go and see. With these children. If it truly is this fire — then I myself will go to that land and ask the price.",
+  "ja": "行って見よ。この子らと共に。まことにこの火のせいなら — その時は我が自らその地へ赴き、代価を問おう。"
+ },
+ "109c6ec5": {
+  "en": "He never does say he'll put it out, does he.",
+  "ja": "消すとは最後まで言わないんだな。"
+ },
+ "a4e4d0e6": {
+  "en": "To say I would put it out would be a lie. I spent all my false promises three hundred years ago.",
+  "ja": "消すと言えば偽りになる。偽りの約束は三百年前に使い果たした。"
+ },
+ "b60ac9de": {
+  "en": "Return to Port Salena and head for the northern Cape ▣ at the end of the Frozen Pier.",
+  "ja": "サレナ港へ戻り、凍りついた埠頭の先 ▣ 北の岬へ行こう。"
+ },
+ "17876a83": {
+  "en": "— Chapter 5 \"Stilled Fleet\" —",
+  "ja": "— 第5章「止まった船団」 —"
+ },
+ "0312f3d5": {
+  "en": "Cape Village \"Last Tide\" — a small village where the land ends. A harpoon and an ice saw lean by every door.",
+  "ja": "岬の村「しまい潮」 — 陸が終わる所の小さな村。どの家の戸口にも銛と氷のこぎりが立てかけてある。"
+ },
+ "c5de8838": {
+  "en": "This is the end of the water. Past here we walk. Ships are no use.",
+  "ja": "ここが水の果て。この先は歩いて行く。船は役に立たない。"
+ },
+ "451bb290": {
+  "en": "Gear up. A day to the fleet, another day past it to the camp. There's nowhere to rest in between.",
+  "ja": "支度して。船団まで一日、船団を越えて野営地までもう一日。途中に休む所はない。"
+ },
+ "36fcbf88": {
+  "en": "The Cape Merchant ◇ sells Frost gear and spears. There is an Altar ✦ too. Head east ▣ out onto the Ice Sea.",
+  "ja": "岬の商人 ◇ が霜の武具と槍を売っている。祭壇 ✦ もある。東 ▣ から氷の海へ出る。"
+ },
+ "5b672379": {
+  "en": "Ice Sea — a white plain with no end in sight. The troughs and crests of the waves have hardened into hills.",
+  "ja": "氷の海 — 果ての見えない白い原。波の谷と峰がそのまま固まって丘になった。"
+ },
+ "31beef6c": {
+  "en": "Step only on the white. The bluish parts (▲) are thin. If you fall in I'll pull you out, so don't scream. Wolves will come.",
+  "ja": "白い所だけ踏んで。青っぽい所(▲)は薄い。落ちたらあたしが引き上げるから、悲鳴は上げないで。狼が来る。"
+ },
+ "1ca09441": {
+  "en": "Thanks for saying that before I fell in.",
+  "ja": "それ、落ちる前に言ってくれてありがとな。"
+ },
+ "9dfd8442": {
+  "en": "Stilled Fleet — dozens of ships stand in the middle of the sea. Sails swell with a wind long gone; prows are stilled mid-cut through the waves.",
+  "ja": "止まった船団 — 数十隻の船が海の真ん中に立っている。帆は風を受けた形のままふくらみ、船首は波を切る途中で止まった。"
+ },
+ "10e5f961": {
+  "en": "There are people on the decks. Hauling ropes, holding the helm, pointing toward land — all stilled.",
+  "ja": "甲板には人々がいる。綱を引き、舵を握り、陸を指さし — 止まったままで。"
+ },
+ "4b6503ef": {
+  "en": "These people… are they all alive?",
+  "ja": "この方たち…みんな生きているんですか？"
+ },
+ "e1e73bbe": {
+  "en": "Just then — something moves on a deck ahead. Black robes, a brass mask. It holds a lantern to a stilled sailor's chest.",
+  "ja": "その時 — 前方の甲板で何かが動く。黒い服に真鍮の仮面。止まった船乗りの胸元に灯籠を当てている。"
+ },
+ "e31e219d": {
+  "en": "What is that thing doing?",
+  "ja": "あれ、何してんだ。"
+ },
+ "7f75c794": {
+  "en": "…The Collector's hands. They tend them so they don't unravel — that's what I was taught.",
+  "ja": "…収集官の働き手。ほどけないよう世話をしてるって — 教わった。"
+ },
+ "cd009a8c": {
+  "en": "What caretaker takes something out? Something just went into that lantern.",
+  "ja": "世話をする人が何を抜き取るんだ？ 今あの灯籠に何か入った。"
+ },
+ "b201e623": {
+  "en": "…I don't know. It's my first time seeing it up close too.",
+  "ja": "…知らない。近くで見たのはあたしも初めて。"
+ },
+ "eb27d12e": {
+  "en": "Press both old switches (○) to open the door (▦) across to the largest ship.",
+  "ja": "古いスイッチ(○)を二つ押すと、一番大きな船へ渡る扉(▦)が開く。"
+ },
+ "cc6b363d": {
+  "en": "The deck of the largest ship. The hands are gone; only a single hound remains, blocking the way.",
+  "ja": "一番大きな船の甲板。働き手たちは消え、猟犬が一匹だけ残って道をふさぐ。"
+ },
+ "4187bdf7": {
+  "en": "It is three times the size of a normal hound. Three lanterns hang from its brass collar, and sacks are strapped all over its back.",
+  "ja": "並の猟犬の三倍はある。真鍮の首輪に灯籠が三つ下がり、背には袋がいくつもくくられている。"
+ },
+ "81a463c0": {
+  "en": "That's the Hound Leader. If it's here, the Collector must be close.",
+  "ja": "猟犬隊長だ。あれがいるなら収集官が近くにいるってことだけど。"
+ },
+ "eb69d133": {
+  "en": "We have to take it down before it goes to report it saw us!",
+  "ja": "俺たちを見たと知らせに行く前に倒すぞ！"
+ },
+ "97967b81": {
+  "en": "As the Hound Leader falls, a lantern on its collar breaks. Something blue flows out — and seeps into the nearest sailor.",
+  "ja": "猟犬隊長が倒れ、首輪の灯籠が一つ割れる。青いものが流れ出て — 一番近い船乗りへしみ込む。"
+ },
+ "d7c42882": {
+  "en": "The stilled sailor's finger moves, ever so slightly. Then it stills again.",
+  "ja": "止まっていた船乗りの指が、ほんの少し動く。そしてまた止まる。"
+ },
+ "2811bac0": {
+  "en": "It went back. What they took, back to its owner.",
+  "ja": "戻りました。抜き取られたものが、持ち主の所へ。"
+ },
+ "e6cf3ba1": {
+  "en": "If it's care, why does he move when it's given back? Why do it in hiding? Why drag hounds along?",
+  "ja": "世話なら、なんで返すと動くの。なんで隠れてやるの。なんで犬を連れ歩くの。"
+ },
+ "c48cc4bc": {
+  "en": "Sana. Who did you say the Chancellor who wrote the edict was?",
+  "ja": "サナ。布告を書いた宰相は誰だと言った？"
+ },
+ "cb7dab6e": {
+  "en": "Lord Kalik. …Let's go. The camp is close. There's someone I want to ask.",
+  "ja": "カリク様。…行こう。野営地が近い。聞きたい人がいる。"
+ },
+ "ae9338ea": {
+  "en": "Head beyond the fleet ▣ to Ice Camp \"Harpoon Yard\".",
+  "ja": "船団の向こう ▣ 氷の野営地「銛場」へ行こう。"
+ },
+ "9f13560a": {
+  "en": "Ice Camp \"Harpoon Yard\" — a village of people who live by holes cut in the ice. Smoke rises from every hide tent.",
+  "ja": "氷の野営地「銛場」 — 氷に穴を開けて暮らす人々の村。革の天幕ごとに煙が上がる。"
+ },
+ "c0bd1657": {
+  "en": "This is where I grew up. The very edge of the Stilled Land. The starlight is thin, so we age little by little.",
+  "ja": "あたしが育った所。止まった地の一番端。星の光が薄いから、あたしたちは少しずつ老いる。"
+ },
+ "d00d5653": {
+  "en": "So people actually die here?",
+  "ja": "じゃあ、ここじゃ人が死ぬこともあるのか？"
+ },
+ "74a8373b": {
+  "en": "Yes. So the people across the way pity us. I'm not so sure. We're the only ones who can hold rites for our grandmothers.",
+  "ja": "うん。だから向こうの人はあたしたちを哀れむ。あたしはよく分からない。ばあちゃんを弔えるのはあたしたちだけだから。"
+ },
+ "4aa9703d": {
+  "en": "Deep in the Ice Sea — the blizzard stands like a wall. You cannot see one step ahead.",
+  "ja": "氷の海の深部 — 吹雪が壁のように立っている。一歩先が見えない。"
+ },
+ "b52002e7": {
+  "en": "Put the map away. You can't read it here. Just watch my back and follow.",
+  "ja": "地図はしまって。ここじゃ見えない。あたしの背中だけ見て来て。"
+ },
+ "fa289815": {
+  "en": "Is this blizzard stilled too? It's moving.",
+  "ja": "この吹雪も止まってるの？ 動いてるけど。"
+ },
+ "465e2bd8": {
+  "en": "It's where the Stilled Land meets the unstilled sea. The two have been clashing like that for three hundred years.",
+  "ja": "止まった地と止まってない海が出会う所。二つがぶつかって三百年ああなってる。"
+ },
+ "d608be2f": {
+  "en": "The map cannot be seen in the blizzard. Somewhere north ▣ is the Whale Graveyard; at the far east ▣ is the Windwall.",
+  "ja": "吹雪の中では地図が見えない。北のどこかに ▣ 鯨の墓場が、東の果てに ▣ 風壁がある。"
+ },
+ "eb8dfa84": {
+  "en": "Whale Graveyard — where a mountain-sized whale stilled mid-breach. Three hundred years of wind have worn the flesh away, leaving ribs standing like pillars.",
+  "ja": "鯨の墓場 — 山ほどの鯨が跳ね上がったまま止まった所。肉は三百年の風に削られ、あばら骨が柱のように並んでいる。"
+ },
+ "3971e536": {
+  "en": "…It's warm. Only here.",
+  "ja": "…あたたかいです。ここだけ。"
+ },
+ "5af1dc23": {
+  "en": "Deep among the bones, there are signs of a hidden foe (強). The way goes on even without a fight.",
+  "ja": "骨の間の奥深くに、隠れた強敵(強)の気配がある。戦わなくても道は続く。"
+ },
+ "54d8b799": {
+  "en": "Windwall — where the blizzard is thickest. The wind comes not as sound but as a wall.",
+  "ja": "風壁 — 吹雪が最も濃い所。風が音ではなく壁としてやって来る。"
+ },
+ "559e1abf": {
+  "en": "Harpooners set lamps here to mark the way. There are three lamp spots (○). Light all three and you'll see the gap (▦) where the wind splits.",
+  "ja": "銛打ちはここに灯りを立てて道を示す。灯りの場所(○)が三つある。全部灯せば風の裂け目(▦)が見える。"
+ },
+ "57a58806": {
+  "en": "I hear your father tried to cross here too.",
+  "ja": "お前の親父さんもここを越えようとしたんだって？"
+ },
+ "97717c49": {
+  "en": "He tried and turned back. With the leg he hurt then, he only ice-fished for the rest of his life. …So I'm going to cross it.",
+  "ja": "越えようとして引き返した。その時痛めた足で、一生氷釣りだけしてた。…だからあたしは越える。"
+ },
+ "1f4cae77": {
+  "en": "The gap where the wind splits. At its center the blizzard stands in the shape of a gate. Two pillars, and an arch above.",
+  "ja": "風の裂け目。その真ん中に吹雪が門の形で立っている。柱が二本、その上にアーチ。"
+ },
+ "15d4e864": {
+  "en": "In the empty space within the gate — a single great eye opens.",
+  "ja": "門の内側の空いた所で — 大きな目が一つ開く。"
+ },
+ "234de735": {
+  "en": "That's the Gatekeeper. It hasn't let anyone through in three hundred years.",
+  "ja": "門番だ。あれが三百年、誰も通さなかった。"
+ },
+ "3a40af7a": {
+  "en": "It's a Blizzard Spirit. It's weak to fire. Ice won't work!",
+  "ja": "吹雪の精霊だ。火に弱い。氷は効かない！"
+ },
+ "a2869181": {
+  "en": "The Gatekeeper scatters. The blizzard lifts — for the first time in three hundred years, the far side of the Windwall is visible.",
+  "ja": "門番が散っていく。吹雪が晴れる — 三百年ぶりに初めて、風壁の向こうが見える。"
+ },
+ "5aaeccc5": {
+  "en": "A Gateway built of black stone. Behind it, there is land. One star in the sky. A cold, blue, cross-shaped star.",
+  "ja": "黒い石を積んだ関門。その後ろに、陸がある。空には星が一つ。冷たく青い、十字の形の星。"
+ },
+ "572f8b11": {
+  "en": "…I crossed it. Father.",
+  "ja": "…越えたよ。父さん。"
+ },
+ "19c9f9e2": {
+  "en": "So that star is the fourth light. It's so close from here.",
+  "ja": "あの星が四つ目の光なんですね。ここからだとあんなに近いです。"
+ },
+ "d1266e98": {
+  "en": "There's a Collector at the Gateway. The post that counts those who cross the sea. On my way out, I said goodbye as I left.",
+  "ja": "関門には収集官がいる。海を渡る人を数える役目だ。出る時は挨拶して出たけど。"
+ },
+ "833f74e8": {
+  "en": "And on the way in?",
+  "ja": "入る時は？"
+ },
+ "c29f1c5b": {
+  "en": "…I don't know anymore.",
+  "ja": "…もう分からない。"
+ },
+ "3c28ba99": {
+  "en": "Head beyond the blizzard ▣ to Sea's End Gateway.",
+  "ja": "吹雪の向こう ▣ 海の果ての関門へ行こう。"
+ },
+ "883b9374": {
+  "en": "— Chapter 7 \"Collector of Scales\" —",
+  "ja": "— 第7章「秤の収集官」 —"
+ },
+ "5388aab6": {
+  "en": "Sea's End Gateway — brass lanterns hang in rows on the black stone walls. A little blue pools in each one.",
+  "ja": "海の果ての関門 — 黒い石壁に真鍮の灯籠が並んで掛かっている。どの灯籠にも青いものが少しずつたまっている。"
+ },
+ "615f4512": {
+  "en": "Those lanterns… they're the same as the one at the fleet. There are hundreds.",
+  "ja": "あの灯籠…船団で見たのと同じだ。何百もある。"
+ },
+ "625e9e9a": {
+  "en": "I didn't see them on my way out. No — I saw them, I just thought they were lamps.",
+  "ja": "出る時は見なかった。いや — 見たけど、ただの灯りだと思ってた。"
+ },
+ "a34785da": {
+  "en": "Press both old switches (○) to open the inner door (▦). There is an Altar ✦ before the door.",
+  "ja": "古いスイッチ(○)を二つ押すと奥の扉(▦)が開く。扉の前に祭壇 ✦ がある。"
+ },
+ "931817f3": {
+  "en": "The innermost part of the Gateway. A short, stout figure stands with its back turned. A round brass mask, a great scale held high overhead.",
+  "ja": "関門の最奥。背が低く太った者が背を向けて立っている。丸い真鍮の仮面、頭上に高く掲げた大きな秤。"
+ },
+ "b17b3052": {
+  "en": "On one pan of the scale rests a lump of blue light; the other is empty, and the scale tilts.",
+  "ja": "秤の片方の皿には青い光の塊が載り、もう片方は空で傾いている。"
+ },
+ "af2a3c48": {
+  "en": "Harpooner Sana. Weight on leaving: seventeen years. Weight on return — seventeen years, three months. Grown, as a leaking vessel would.",
+  "ja": "銛打ちサナ。出た時の重さは十七年。戻った重さは — 十七年と三月。漏れる器らしく増えたな。"
+ },
+ "45703b4f": {
+  "en": "Collector. At the fleet I saw the hands taking something out of people. What is it?",
+  "ja": "収集官様。船団で働き手が人から何かを抜き取るのを見ました。あれは何ですか。"
+ },
+ "0d6f2999": {
+  "en": "Time that could not flow. It is useless to the stilled. Gathering what is useless is what collection means.",
+  "ja": "流れそこねた時間だ。止まった者には用がない。用のないものを集めるのが収集だ。"
+ },
+ "badb379a": {
+  "en": "It wasn't useless. When it was given back, his finger moved!",
+  "ja": "用がなくなんてありません。返したら指が動きました！"
+ },
+ "ea7dfae3": {
+  "en": "That is precisely why it is not given back.",
+  "ja": "だから返さぬのだ。"
+ },
+ "bd60dd17": {
+  "en": "The mask turns toward the party. The one long horizontal slit of its eyehole sweeps over Terry's sword and Kael's staff.",
+  "ja": "仮面が一行の方へ回る。目の穴の横長の隙間が一つ、テリーの剣とケイルの杖をなめるように見る。"
+ },
+ "749162a4": {
+  "en": "And you. The edict read well, I see. Write \"put it out,\" and instead of putting it out you would bring it here. The master knew.",
+  "ja": "そしてお前たち。布告はよく読まれたな。「消せ」と書けば、消しに行く代わりに持って来ると、主はご存じだった。"
+ },
+ "dadc2cba": {
+  "en": "…Bring it? Bring what?",
+  "ja": "…持って来る？ 何を。"
+ },
+ "095662dc": {
+  "en": "Dawn. The second shard of the fallen light. The master is waiting. For that which you have carried here.",
+  "ja": "黎明。落ちた光の二つ目のかけら。主がお待ちだ。お前たちが持って来たそれを。"
+ },
+ "7d3660a7": {
+  "en": "The edict — was bait? Even my brother unraveling?",
+  "ja": "布告が — 餌だった？ あたしの弟がほどけてるのも？"
+ },
+ "88e493ca": {
+  "en": "Let us weigh you. Four masters of Dawn, and one leaking vessel. My scale has never been wrong.",
+  "ja": "量ってみよう。黎明の主が四人と、漏れる器が一つ。我が秤は間違えたことがない。"
+ },
+ "c8386e3b": {
+  "en": "The scale snaps. The lump of blue light rolls off the pan — and the hundreds of lanterns on the walls all sway at once.",
+  "ja": "秤が折れる。皿の上の青い光の塊が転げ落ち — 壁に掛かった何百もの灯籠が一斉に揺れる。"
+ },
+ "89d8cf21": {
+  "en": "…Wrong. For the first time. I must tell the master — Lord Kalik — that the weight must be taken again…",
+  "ja": "…間違えたか。初めて。主に — カリク様に — 重さを量り直さねばと…"
+ },
+ "ee325bb9": {
+  "en": "The Collector falls. The mask comes off. There is no face beneath it. The brass mask was the face.",
+  "ja": "収集官が倒れる。仮面が外れる。その中に顔はない。真鍮の仮面が顔だった。"
+ },
+ "c675d8af": {
+  "en": "Kalik. That's the Chancellor who wrote the edict.",
+  "ja": "カリク。布告を書いた宰相じゃないか。"
+ },
+ "106495aa": {
+  "en": "He stood by the Starkeeper for three hundred years. The first name I ever learned was the Starkeeper's, and the next was Lord Kalik's.",
+  "ja": "三百年、星守り様のそばを守った方だ。生まれて最初に覚えた名前が星守り様、その次がカリク様だった。"
+ },
+ "347a872d": {
+  "en": "That man — is unraveling my brother. To lure you here.",
+  "ja": "その人が — あたしの弟をほどいてる。あんたたちを呼ぶために。"
+ },
+ "4e898740": {
+  "en": "Sana.",
+  "ja": "サナ。"
+ },
+ "2dffa18b": {
+  "en": "What I said about putting out the lighthouses, I take it back. …Sorry. I walked three months and pointed my harpoon at the wrong people.",
+  "ja": "灯台を消せと言ったこと、取り消す。…ごめん。三月歩いて、見当違いの人たちに銛を向けた。"
+ },
+ "c02b109f": {
+  "en": "You went and saw. And after seeing, you changed your mind. Our ancestors couldn't do that in three hundred years.",
+  "ja": "君は行って見たんだ。見てから変えた。僕らの先祖はそれが三百年できなかった。"
+ },
+ "b920a807": {
+  "en": "Let's go to your brother. Right now.",
+  "ja": "弟さんの所へ行きましょう。今すぐ。"
+ },
+ "ab6b04c5": {
+  "en": "Head beyond the Gateway ▣ out to Stilled Land Shore.",
+  "ja": "関門の向こう ▣ 止まった地の岸辺へ出よう。"
+ },
+ "f9edfcc5": {
+  "en": "Past the Gateway, the ground underfoot turns from ice to earth.",
+  "ja": "関門を出ると、足元が氷から土に変わる。"
+ },
+ "05f12846": {
+  "en": "There is no sun or moon in the sky. A single blue cross-shaped star flickers as if breathing.",
+  "ja": "空には日も月もない。青い十字の星が一つ、息をするようにまたたく。"
+ },
+ "98efc279": {
+  "en": "Welcome. This is my home. The land where nothing changes.",
+  "ja": "ようこそ。あたしの故郷。何も変わらない地。"
+ },
+ "0ad12a15": {
+  "en": "…No, it's changing now. For the worse.",
+  "ja": "…いや、今は変わってるか。悪い方に。"
+ },
+ "f7a18dfc": {
+  "en": "Where's the village your brother is in?",
+  "ja": "弟がいる村は？"
+ },
+ "24d8fcee": {
+  "en": "First Frost. Half a day down this road. Let's go.",
+  "ja": "初霜。この道を半日。行こう。"
+ },
+ "3c3543df": {
+  "en": "— Season 2 \"The Fallen Lights\" · Part 1 \"The Answering Light\" End —",
+  "ja": "— シーズン2「落ちた光たち」 · 第1部「答える光」 終 —"
+ },
+ "5667c6aa": {
+  "en": "Part 2 \"The Stilled Land\" is in the works. Your progress so far has been saved.",
+  "ja": "第2部「止まった地」は準備中です。これまでの記録は保存されています。"
+ }
+}

@@ -1,0 +1,798 @@
+{
+ "7b1fe56b": {
+  "en": "Since the Dawn faded, forest wolves come right down to the wheat fields. At this rate I can't bake our winter bread.",
+  "ja": "黎明が消えてから、森の狼が麦畑まで下りてくるの。このままじゃ冬のパンが焼けないわ。"
+ },
+ "b7ee9f01": {
+  "en": "If you're headed to the forest, could you chase them off?",
+  "ja": "森へ行くなら、追い払ってくれない？"
+ },
+ "f0c2637b": {
+  "en": "The wolves are still prowling around. Be careful.",
+  "ja": "狼がまだうろついてるわ。気をつけて。"
+ },
+ "f0160dd6": {
+  "en": "The fields are quiet again! Thank you. It's not fresh from the oven, but take this with you.",
+  "ja": "畑が静かになったわ！ありがとう。焼きたてじゃないけど、これを持っていって。"
+ },
+ "833eb8ec": {
+  "en": "No worries about bread this winter. Come back and I'll bake you something warm.",
+  "ja": "この冬のパンは心配ないわ。戻ったら温かいのを焼いてあげる。"
+ },
+ "63fe8d14": {
+  "en": "Raiders cleaned out my whole cart while I was crossing the ridge. What do I tell the boss…",
+  "ja": "尾根越えの途中、略奪者に荷車ごとやられた。旦那に何て言えば…"
+ },
+ "a00149ee": {
+  "en": "If you thin them out a bit, the next load should make it across safely.",
+  "ja": "奴らの数を減らしてくれりゃ、次の荷は無事に越えられるはずだ。"
+ },
+ "13630e83": {
+  "en": "I can still hear them whistling up on the ridge.",
+  "ja": "まだ尾根の方から奴らの口笛が聞こえる。"
+ },
+ "ba0f5aa4": {
+  "en": "The road's open! This load made it across safe. Here, this comes out of my wages. Take it.",
+  "ja": "道が開いた！今度の荷は無事に越えたぞ。手間賃から分けるんだ、取っとけ。"
+ },
+ "4ae87ad7": {
+  "en": "Crossing the ridge feels like a stroll these days. Thanks to you.",
+  "ja": "近ごろは尾根越えも散歩みたいだ。おかげさ。"
+ },
+ "5cb975e2": {
+  "en": "The moment the Sealstone lit up, the sky over the village got a little brighter. Did you see?",
+  "ja": "封印石が光った瞬間、村の方の空が少し明るくなった。見たか？"
+ },
+ "519b649c": {
+  "en": "I saw. If reviving one does that much, you can tell how dark it was while all three were out.",
+  "ja": "見たよ。一つであれなら、三つとも消えていた間どれほど暗かったか分かるね。"
+ },
+ "986fec89": {
+  "en": "You know a lot about the Seals. Did you read it in a book?",
+  "ja": "お前、封印に詳しいな。本で読んだのか？"
+ },
+ "c8a80131": {
+  "en": "…We had a lot of books like that at home. That's all.",
+  "ja": "…家にそういう本が多かった。それだけだよ。"
+ },
+ "8245cb60": {
+  "en": "Good thing. All I know is the sword.",
+  "ja": "助かるよ。俺は剣しか知らないから。"
+ },
+ "e02b1fa6": {
+  "en": "How did you two end up traveling together?",
+  "ja": "お二人はどうして一緒に旅を？"
+ },
+ "dd51a30b": {
+  "en": "The night the village was attacked, he dragged me out of a burning barn.",
+  "ja": "村が襲われた夜、こいつが燃える納屋から俺を引っぱり出したんだ。"
+ },
+ "19db679f": {
+  "en": "I didn't drag you out. You were standing in the doorway, and I couldn't get past.",
+  "ja": "引っぱり出してない。君が戸口をふさいで、僕が通れなかっただけだ。"
+ },
+ "0242c2b1": {
+  "en": "(laughs) Everyone at the temple is so quiet. I haven't heard bickering like this in a long time.",
+  "ja": "(笑) 神殿ではみんな静かなんです。こんな言い合い、久しぶりに聞きました。"
+ },
+ "89f6bba9": {
+  "en": "Tell us if we're too loud.",
+  "ja": "うるさかったら言えよ。"
+ },
+ "e12d400e": {
+  "en": "No. I like it.",
+  "ja": "いいえ。好きです。"
+ },
+ "d9127e62": {
+  "en": "So the three of you go around fixing Seals. Who's paying you?",
+  "ja": "三人で封印を直して回ってるって。金は誰が出すんだ？"
+ },
+ "f9575be5": {
+  "en": "Nobody.",
+  "ja": "誰も。"
+ },
+ "6bf39fc1": {
+  "en": "The villagers did pack us some bread.",
+  "ja": "村の方々がパンを包んでくれました。"
+ },
+ "46c24cb5": {
+  "en": "(sighs) Forget it. I just chase shadows. 5 years now. My brother followed them and never came back.",
+  "ja": "(ため息) もういい。オレは影を追うだけさ。5年目だ。兄貴が奴らを追って帰らなかったんでね。"
+ },
+ "056f2575": {
+  "en": "…I hope you find him.",
+  "ja": "…見つかるといいね。"
+ },
+ "2a39e7f6": {
+  "en": "I will. So don't you die on me halfway. Finding new travel mates is a pain.",
+  "ja": "見つけるさ。だからお前ら、途中で死ぬなよ。道連れを探し直すのは面倒だからな。"
+ },
+ "15d4a327": {
+  "en": "This temple has the same pillar patterns as the Temple of Light where I grew up. Yet our records never mention it.",
+  "ja": "この神殿、わたしが育った光の神殿と柱の模様が同じです。でも神殿の記録には一行もありませんでした。"
+ },
+ "e9d7dea2": {
+  "en": "Maybe someone erased it.",
+  "ja": "消したのかもしれない。"
+ },
+ "f4d43bdf": {
+  "en": "Why?",
+  "ja": "なぜですか？"
+ },
+ "525c8203": {
+  "en": "…Who knows. Maybe there was something they didn't want remembered.",
+  "ja": "…さあ。残したくないものがあったんだろう。"
+ },
+ "f27aad9f": {
+  "en": "The Sentinel wasn't even guarding treasure. Just an empty room.",
+  "ja": "守護像が守ってたのは宝でもなかった。空っぽの部屋だったぜ。"
+ },
+ "9dfd2af5": {
+  "en": "Nobody guards an empty room. Something was there. Once.",
+  "ja": "空の部屋を守るわけない。何かあったんだ。昔は。"
+ },
+ "f8f4c7ae": {
+  "en": "The Lord's \"Herald,\" it said. If a herald is that strong, what's the real thing like?",
+  "ja": "君主の「前触れ」と言ったな。前触れであれなら、本体はどうなんだ。"
+ },
+ "3b7d7127": {
+  "en": "Don't think about it. Think too much and your arrow misses.",
+  "ja": "考えるな。矢は考えすぎると外れる。"
+ },
+ "5a00554a": {
+  "en": "…Sometimes I hear something like crying from inside that Rift. Is it only me?",
+  "ja": "…あの裂け目の奥から、時々泣き声のようなものが聞こえます。わたしだけですか？"
+ },
+ "0aded259": {
+  "en": "(silent for a moment) …It's the wind.",
+  "ja": "(しばらく黙る) …風の音だよ。"
+ },
+ "c93efcd8": {
+  "en": "Is it…",
+  "ja": "そうですか。"
+ },
+ "801cfbad": {
+  "en": "We'll know when we get there.",
+  "ja": "行けば分かるさ。"
+ },
+ "80e41c59": {
+  "en": "It's over. All three Seals stand.",
+  "ja": "終わった。三つの封印が全部立った。"
+ },
+ "08a08bdb": {
+  "en": "Look at the sky. I've never seen a morning this bright.",
+  "ja": "空を見てください。こんなに明るい朝は初めてです。"
+ },
+ "dc4c11e0": {
+  "en": "I've still got business. Haven't found my brother yet.",
+  "ja": "オレはまだ用が残ってる。兄貴が見つかってないからな。"
+ },
+ "89d24911": {
+  "en": "Kael? Aren't you happy?",
+  "ja": "ケイル？嬉しくないのか？"
+ },
+ "b9752af8": {
+  "en": "I am. It's just — I wonder if it's all right for it to be this bright.",
+  "ja": "嬉しいよ。ただ — こんなに明るくていいのかと思って。"
+ },
+ "6a00336f": {
+  "en": "Listen to you, complaining about good luck.",
+  "ja": "贅沢な悩みだな。"
+ },
+ "de932b7b": {
+  "en": "Head to ▣ Argen Forest, south of the village",
+  "ja": "村の南 ▣ アルゲンの森へ行こう"
+ },
+ "ed8c6fdf": {
+  "en": "Cut the Barrier Root in ▣ Whispering Woods, deeper in the forest",
+  "ja": "森の奥 ▣ ささやく樹林で結界の根を断とう"
+ },
+ "474ff561": {
+  "en": "Revive the first Seal at the Sealstone in Argen Forest",
+  "ja": "アルゲンの森の封印石で一つ目の封印をよみがえらせよう"
+ },
+ "e2f4f344": {
+  "en": "Deep in the forest ▣ Echo Cave → inside ▣ Crystal Hollow, defeat the Devourer",
+  "ja": "森の奥 ▣ こだまの洞窟 → その奥 ▣ 水晶の空洞の捕食者を倒そう"
+ },
+ "0e093dc9": {
+  "en": "Revive the second Seal at the Sealstone in Echo Cave",
+  "ja": "こだまの洞窟の封印石で二つ目の封印をよみがえらせよう"
+ },
+ "f29b1f05": {
+  "en": "Settle what is happening on ▣ Ashen Plateau, deep in the cave",
+  "ja": "洞窟の奥 ▣ 灰色の高原で起きていることに片をつけよう"
+ },
+ "f21f68f8": {
+  "en": "Cross ▣ Wind Ridge at the plateau's edge — the Gust Master blocks the way",
+  "ja": "高原の果て ▣ 風の尾根を越えよう — 突風の主が道をふさぐ"
+ },
+ "b9dea506": {
+  "en": "Get past the Sentinel of ▣ Forgotten Temple, northeast of the trade village",
+  "ja": "商人村の北東 ▣ 忘れられた神殿の守護像を越えよう"
+ },
+ "fb6982ee": {
+  "en": "Face the Lord's Herald at ▣ Rift Entrance, deep in the temple",
+  "ja": "神殿の奥 ▣ 裂け目の入口で君主の前触れに立ち向かおう"
+ },
+ "2816601d": {
+  "en": "Break through ▣ Rift Depths, past the Rift Entrance",
+  "ja": "裂け目の入口の先 ▣ 裂け目の深部を突破しよう"
+ },
+ "d1befe98": {
+  "en": "Revive the last Seal at the Altar of the End",
+  "ja": "終焉の祭壇で最後の封印をよみがえらせよう"
+ },
+ "eaee78b9": {
+  "en": "Ready, Terry? Take the village's south road (down) and you'll reach Argen Forest.",
+  "ja": "テリー、準備はいい？村の南の道(下)から出ればアルゲンの森だ。"
+ },
+ "69c921a5": {
+  "en": "Monsters appear in tall grass (Rift zones). Rest and save at an Altar ✦ .",
+  "ja": "草むら(裂け目地帯)では魔物が出る。祭壇 ✦ で休んでセーブして。"
+ },
+ "4de66fed": {
+  "en": "Buying gear from the Merchant ◇ will make things safer.",
+  "ja": "商人 ◇ から装備を買っておくと心強いよ。"
+ },
+ "27d35069": {
+  "en": "The shadows ravaged our village… Please, revive the Seals.",
+  "ja": "村が影にやられた… どうか封印をよみがえらせてくれ。"
+ },
+ "063c6b2e": {
+  "en": "Signpost: The Seal 封 sleeps in the deepest part of the forest.",
+  "ja": "道しるべ: 森の最も深い所に封印 封 が眠っている。"
+ },
+ "37e922ca": {
+  "en": "Signpost: The Sealstone is wrapped in a root barrier — cut the barrier in ▣ Whispering Woods, deeper in the forest.",
+  "ja": "道しるべ: 封印石は根の結界に包まれている — 森の奥 ▣ ささやく樹林で結界を断て。"
+ },
+ "336617ae": {
+  "en": "Signpost: Stand before the Seal and its Guardian wakes — go with enough levels and gear.",
+  "ja": "道しるべ: 封印の前に立てば守護者が目覚める — レベルと装備を整えて行け。"
+ },
+ "991fcea1": {
+  "en": "The Seal's aura blocks the way. First revive this forest's Seal.",
+  "ja": "封印の気配が道をふさぐ。まずこの森の封印をよみがえらせよ。"
+ },
+ "d0d07d1c": {
+  "en": "The Sealstone is wrapped in a root barrier. You must cut the Barrier Root in ▣ Whispering Woods, deeper in the forest.",
+  "ja": "封印石が根の結界に包まれている。森の奥 ▣ ささやく樹林で結界の根を断たねばならない。"
+ },
+ "73e2c35d": {
+  "en": "The way will not open until the second Seal is revived.",
+  "ja": "二つ目の封印をよみがえらせるまで道は開かない。"
+ },
+ "5b23c438": {
+  "en": "The Sealstone is covered in black crystal. You must defeat the Devourer in ▣ Crystal Hollow, deeper in the cave.",
+  "ja": "封印石が黒い水晶に覆われている。洞窟の奥 ▣ 水晶の空洞の捕食者を倒さねばならない。"
+ },
+ "f5b61ac7": {
+  "en": "Since the Dawn grew faint, even the wind has turned ashen. Pray revive the Seals.",
+  "ja": "黎明が薄れてから風までも灰色じゃ。封印をよみがえらせてくだされ。"
+ },
+ "fd2f25cc": {
+  "en": "They say the secret of the Seals sleeps in the Forgotten Temple to the north.",
+  "ja": "北の忘れられた神殿に封印の秘密が眠っておるそうじゃ。"
+ },
+ "4d3acaa8": {
+  "en": "The north temple's door is shut tight. Something on the plateau seems unsettled — let's go back to Ashen Plateau (south ▣).",
+  "ja": "北の神殿の扉は固く閉ざされている。高原にまだ片づいていないことがあるようだ — 灰色の高原(南 ▣)へ戻ってみよう。"
+ },
+ "4c739305": {
+  "en": "Inscription: \"The three Seals bound the light of Dawn and sealed the Rift.\"",
+  "ja": "碑文: 『三つの封印は黎明の光を閉じこめ、裂け目を封じたり。』"
+ },
+ "6d964d0a": {
+  "en": "Inscription: \"Yet the light is not eternal; when the time comes, a guardian shall raise the Seals anew.\"",
+  "ja": "碑文: 『されど光は永遠ならず、時至らば守り手が封印を再び立てん。』"
+ },
+ "58b9b0f3": {
+  "en": "Inscription: \"The Source of Dawn lies beyond the Seals — asleep in the heart of the Rift.\"",
+  "ja": "碑文: 『黎明の根源は封印の彼方 — 裂け目の心臓に眠る。』"
+ },
+ "f004d5df": {
+  "en": "— Everyone's Pixel Adventure · Part 1 —",
+  "ja": "— みんなのピクセル冒険 · 第1部 —"
+ },
+ "2be10010": {
+  "en": "The continent of Argen. Long ago, three Seals held back the \"Rift\" and kept the world safe.",
+  "ja": "大陸アルゲン。遠い昔より三つの封印が「裂け目」をふさぎ、世界を守ってきた。"
+ },
+ "d93cbafe": {
+  "en": "But as the Seals weakened, shadow monsters began to seep out of the Rift.",
+  "ja": "だが封印が弱まり、裂け目から影の魔物があふれ出し始めた。"
+ },
+ "e77f5b1f": {
+  "en": "Argen Village, Terry's home, was clawed by the shadows too.",
+  "ja": "テリーの故郷アルゲン村も影に爪を立てられた。"
+ },
+ "45809a43": {
+  "en": "Terry, the shadows that struck your village… they came from the Rift.",
+  "ja": "テリー、君の村を襲った影… 裂け目から出てきたものだ。"
+ },
+ "5d52e7b8": {
+  "en": "So if we raise those Seals again, we can stop them, right?",
+  "ja": "じゃあ、その封印を立て直せば止められるんだな？"
+ },
+ "07d58efc": {
+  "en": "We must defeat the Seal Guardians and bring back the light of Dawn. All three.",
+  "ja": "封印の守護者を倒して黎明の光を取り戻すんだ。三つとも。"
+ },
+ "bd617ee7": {
+  "en": "…All right. Let's go. To take back the Dawn.",
+  "ja": "…よし。行こう。黎明を取り戻しに。"
+ },
+ "0f010d72": {
+  "en": "Talk to the villagers, look over the Merchant ◇ and Altar ✦ , then leave by the south road.",
+  "ja": "村人と話し、商人 ◇·祭壇 ✦ を見てから南の道へ出よう。"
+ },
+ "ef5b4311": {
+  "en": "Argen Forest — even the air is chill.",
+  "ja": "アルゲンの森 — 空気までひんやりしている。"
+ },
+ "c739da79": {
+  "en": "The Rift's aura is thick from here on. Step into tall grass and monsters will come out.",
+  "ja": "ここから裂け目の気配が濃い。草むらを踏めば魔物が出るよ。"
+ },
+ "c77dcdb3": {
+  "en": "We cut our way through to the Seal. Stay close.",
+  "ja": "封印まで突き進むぞ。離れるな。"
+ },
+ "6376c794": {
+  "en": "One Seal has its light back! That's the first.",
+  "ja": "封印が一つ光を取り戻した！一つ目だ。"
+ },
+ "c28e0ada": {
+  "en": "As the Rift Guardian fades, the warm light of Dawn spreads from the Sealstone.",
+  "ja": "裂け目の守護者が消えると、封印石から温かい黎明の光が広がる。"
+ },
+ "31543fb9": {
+  "en": "…Good, I feel lighter. On to the next Seal.",
+  "ja": "…よし、体が軽い。次の封印へ行こう。"
+ },
+ "63f56df9": {
+  "en": "A cave mouth has opened in the deepest part of the forest. The second Seal is below it.",
+  "ja": "森の最も深い所に洞窟の入口が開いた。二つ目の封印はその下だ。"
+ },
+ "d25bc608": {
+  "en": "— Chapter 1 \"The Day Dawn Faded\" Complete —",
+  "ja": "— 第1章 「黎明が消えた日」 完了 —"
+ },
+ "0be06b09": {
+  "en": "Enter the cave ▣ in the deepest part of the forest to begin Chapter 2.",
+  "ja": "森の最も深い所の洞窟 ▣ に入ると第2章が始まる。"
+ },
+ "d8ffa680": {
+  "en": "Echo Cave — footsteps echo into the deep dark.",
+  "ja": "こだまの洞窟 — 足音が深い闇の中へこだまする。"
+ },
+ "38d3b38d": {
+  "en": "A weary priestess sits slumped beside the altar.",
+  "ja": "祭壇のそばに、疲れた司祭が一人もたれて座っている。"
+ },
+ "8256303d": {
+  "en": "…Travelers? I am Mia, of the Temple of Light. I came to revive the Seal.",
+  "ja": "…旅の方？わたしは光の神殿のミア。封印をよみがえらせに来ました。"
+ },
+ "84216d15": {
+  "en": "A priestess with healing arts — you'd be a great help.",
+  "ja": "癒しの術を使う司祭か — 大きな力になる。"
+ },
+ "2bdf38cd": {
+  "en": "Please let me come with you. The second Seal lies deep below here.",
+  "ja": "ご一緒させてください。二つ目の封印はこの下の深い所にあります。"
+ },
+ "5fdbcbd9": {
+  "en": "Mia joined the party! (",
+  "ja": "ミアが仲間になった！ ("
+ },
+ "95229ef1": {
+  "en": "The second Seal has regained the Dawn too!",
+  "ja": "二つ目の封印も黎明を取り戻しました！"
+ },
+ "a95209fd": {
+  "en": "The Abyss Guardian scatters, and a faint morning light seeps into the depths of the cave.",
+  "ja": "深淵の守護者が散り、洞窟の奥にかすかな朝の光がにじむ。"
+ },
+ "a48bee03": {
+  "en": "Only the last one remains. The road will be harder.",
+  "ja": "残るは最後の一つ。もっと険しい道になる。"
+ },
+ "6ba6a419": {
+  "en": "— Chapter 2 \"Echo Cave\" Complete —",
+  "ja": "— 第2章 「こだまの洞窟」 完了 —"
+ },
+ "286a734e": {
+  "en": "Leave by the path ▣ at the cave's deepest point for Ashen Plateau — Chapter 3 begins.",
+  "ja": "洞窟の最も深い所の道 ▣ から出ると灰色の高原 — 第3章が始まる。"
+ },
+ "fcbf9e46": {
+  "en": "Ashen Plateau — the Dawn has faded, and even the wind is ashen.",
+  "ja": "灰色の高原 — 黎明が薄れ、風までも灰色だ。"
+ },
+ "6b33b484": {
+  "en": "The monster packs are thick here. Fiercer ones are roaming.",
+  "ja": "魔物の群れが濃い。もっと凶暴なのがうろついてる。"
+ },
+ "ad760781": {
+  "en": "I heard there is a village on the eastern ridge. Let's upgrade our gear.",
+  "ja": "東の尾根に人の村があると聞きました。装備を整えましょう。"
+ },
+ "126052d3": {
+  "en": "The middle of the plateau — a man ringed by a pack of shadows is swinging a dagger.",
+  "ja": "高原の真ん中 — 影の群れに囲まれた男が短剣を振るっている。"
+ },
+ "1bc9cf55": {
+  "en": "Tch, there's too many… Hey, you there! Just gonna stand and watch?!",
+  "ja": "ちっ、数が多すぎる… そこのあんたら！見てるだけか？！"
+ },
+ "22d7fa4f": {
+  "en": "(No choice but to help!) Kael, Mia — here we go!",
+  "ja": "(助けるしかない！) ケイル、ミア — 行くぞ！"
+ },
+ "a16bc438": {
+  "en": "…That was close. Thanks. I'm Kor, a wanderer who chases shadows.",
+  "ja": "…助かった。礼を言う。オレはコル、影を追う流れ者さ。"
+ },
+ "087f0b22": {
+  "en": "You chase shadows? Then our road is the same.",
+  "ja": "影を追っている？なら僕らと道は同じだね。"
+ },
+ "e276e20d": {
+  "en": "Seals, huh… Sounds fun. I'll tag along to the end.",
+  "ja": "封印ねえ… 面白そうだ。最後までついてってやるよ。"
+ },
+ "c2287297": {
+  "en": "— Chapter 3 \"Ashen Plateau\" Kor Joins —",
+  "ja": "— 第3章 「灰色の高原」 コル加入 —"
+ },
+ "21529e76": {
+  "en": "Upgrade your gear at the trade village ◇ to the east and prepare for the next Seal.",
+  "ja": "東の商人村 ◇ で装備を整え、次の封印に備えよう。"
+ },
+ "864d4ab9": {
+  "en": "Kor joined the party! (",
+  "ja": "コルが仲間になった！ ("
+ },
+ "3c78cde7": {
+  "en": "Windward Trade Village — a small trading village with its back to the plateau wind.",
+  "ja": "風受けの商人村 — 高原の風を背にした小さな交易の村。"
+ },
+ "8af58403": {
+  "en": "I'm a regular here. Lots of good stuff — even mithril and plate.",
+  "ja": "ここはオレの行きつけさ。いい品が多い — ミスリル·板金まである。"
+ },
+ "872d1b0f": {
+  "en": "Forgotten Temple — faint rune-light pulses between the cold stone pillars.",
+  "ja": "忘れられた神殿 — 冷えた石柱の間でかすかなルーンの光が脈打つ。"
+ },
+ "c25f281e": {
+  "en": "This… is the same style as the Temple of Light. There must be records about the source of the Seals.",
+  "ja": "ここ… 光の神殿と同じ様式です。封印の根源についての記録があるはずです。"
+ },
+ "9795e0cf": {
+  "en": "Watch the floor. It's laid with traps (▲). Press both switches (○) to open the inner door (▦).",
+  "ja": "床に気をつけろ。罠(▲)がある。スイッチ(○)を二つとも押せば奥の扉(▦)が開く。"
+ },
+ "5f9aa346": {
+  "en": "The inner altar — a giant statue slowly opens its eyes.",
+  "ja": "奥の祭壇 — 巨大な石像がゆっくりと目を開く。"
+ },
+ "73822e56": {
+  "en": "It's the Sentinel that guards the secret of the Seals. We have to get past it to go in.",
+  "ja": "封印の秘密を守る守護像だ。越えなければ中へ入れない。"
+ },
+ "7b44ce71": {
+  "en": "As the Sentinel halts, the runes on the altar all light up at once.",
+  "ja": "守護像が止まると、祭壇のルーンが一斉に光る。"
+ },
+ "d0e64a16": {
+  "en": "\"The light of Dawn was once one — split into three Seals, it has held down the Rift.\"",
+  "ja": "『黎明の光は本来ひとつ — 三つの封印に分かれ、裂け目を抑えてきた。』"
+ },
+ "909c26fc": {
+  "en": "It means that when the three Seals stand again… the Dawn becomes one once more.",
+  "ja": "三つの封印が再び立てば… 黎明がひとつに戻るという意味です。"
+ },
+ "9f0a65c8": {
+  "en": "The Source lies beyond the Rift. If someone weakened the Seals to get at it…",
+  "ja": "根源は裂け目の向こう。誰かがそれを狙って封印を弱めたのなら…"
+ },
+ "19b53eff": {
+  "en": "…The Shadow Lord. So the rumors were true.",
+  "ja": "…影の君主。噂は本当だったか。"
+ },
+ "a91e19b5": {
+  "en": "— Chapter 4 \"Forgotten Temple\" Complete —",
+  "ja": "— 第4章 「忘れられた神殿」 完了 —"
+ },
+ "cac70295": {
+  "en": "The road to the last Seal — a door ▣ to the Rift has opened inside the temple.",
+  "ja": "最後の封印へ向かう道 — 神殿の奥に裂け目へ通じる扉 ▣ が開いた。"
+ },
+ "9a3e1bf4": {
+  "en": "Rift Entrance — the air shimmers dark red, and monsters can be felt on every side.",
+  "ja": "裂け目の入口 — 空気が赤黒く揺らめき、魔物の気配が四方に満ちている。"
+ },
+ "da3b5afd": {
+  "en": "…To have come this far. Admirable. But for the Seals, it is already too late.",
+  "ja": "…ここまで来るとは。殊勝なことよ。だが封印はもう手遅れだ。"
+ },
+ "87e4bac1": {
+  "en": "That voice… a being from beyond the Rift. It's the Shadow Lord.",
+  "ja": "この声… 裂け目の向こうの存在。影の君主だ。"
+ },
+ "5bef4465": {
+  "en": "Don't get scared. Whatever blocks the road, we cut it down!",
+  "ja": "ビビるこたぁない。道をふさぐものは全部斬って進む！"
+ },
+ "b2d5399e": {
+  "en": "The Rift writhes, and a part of the Lord's power takes shape.",
+  "ja": "裂け目がうごめき、君主の力の一部が形を成す。"
+ },
+ "fafa2888": {
+  "en": "If you can overcome my Herald, go on to the altar.",
+  "ja": "我が前触れを越えられるなら、祭壇へ行ってみよ。"
+ },
+ "20b79c3f": {
+  "en": "The Lord's Herald scatters, revealing a path ▣ to the inner altar.",
+  "ja": "君主の前触れが散り、奥の祭壇へ通じる道 ▣ が現れる。"
+ },
+ "bbf418bd": {
+  "en": "The last Seal is past there. Let's go — and see this through.",
+  "ja": "最後の封印はあの先だ。行こう — 決着をつけに。"
+ },
+ "1da25d71": {
+  "en": "Altar of the End — the third Seal sleeps in dark red light.",
+  "ja": "終焉の祭壇 — 三つ目の封印が赤黒い光の中に眠っている。"
+ },
+ "ca9e8922": {
+  "en": "This is the last one. The last Seal that will bring back the Dawn.",
+  "ja": "最後です。黎明を取り戻す最後の封印。"
+ },
+ "3f216350": {
+  "en": "Rest well at the Altar ✦ , then stand before the Seal 封 .",
+  "ja": "祭壇 ✦ で十分に休んで、封印 封 の前に立とう。"
+ },
+ "ab382251": {
+  "en": "Whispering Woods — a wind like someone's whisper blows through the leaves.",
+  "ja": "ささやく樹林 — 木の葉の間を、誰かのささやきのような風が吹く。"
+ },
+ "a1ec802b": {
+  "en": "The Barrier Root wrapping the Sealstone is in here. A vine gate (▦) blocks the way.",
+  "ja": "封印石を包む結界の根はこの奥だ。ツタの扉(▦)が道をふさいでいるね。"
+ },
+ "5d336da0": {
+  "en": "Step on both ancient switches (○) and the gate opens. Keep clear of the thorn traps (▲).",
+  "ja": "古代のスイッチ(○)を二つとも踏めば扉が開く。茨の罠(▲)は避けて。"
+ },
+ "c3d460e3": {
+  "en": "…Kael, how do you know so much about the Seals?",
+  "ja": "…ケイル、お前どうして封印にそんなに詳しいんだ？"
+ },
+ "9ad7aca7": {
+  "en": "…I read about them. Let's go.",
+  "ja": "…本で読んだ。行こう。"
+ },
+ "4376d9a9": {
+  "en": "A huge mass of roots grips the barrier that stretches toward the Sealstone.",
+  "ja": "巨大な根の塊が、封印石へ伸びる結界をつかんでいる。"
+ },
+ "99a5b5ce": {
+  "en": "So that's the Barrier Root. Cut it down!",
+  "ja": "あれが結界の根か。断ち切るぞ！"
+ },
+ "f860643c": {
+  "en": "The Barrier Root withers and scatters. In that moment — a faint voice is heard within.",
+  "ja": "結界の根が干からびて散る。その瞬間 — かすかな声がまじって聞こえる。"
+ },
+ "cb899947": {
+  "en": "…I want… to go home…",
+  "ja": "…家に… 帰りたい…"
+ },
+ "2642486b": {
+  "en": "Just now… wasn't that a person's voice?",
+  "ja": "今の… 人の声じゃなかったか？"
+ },
+ "49bd7532": {
+  "en": "…Probably the wind. The barrier is gone. Let's go to the forest's Seal 封 .",
+  "ja": "…風の音だろう。結界は解けた。森の封印 封 へ行こう。"
+ },
+ "1f3892a2": {
+  "en": "Crystal Hollow — black crystal covers the walls and ceiling, pulsing faintly.",
+  "ja": "水晶の空洞 — 黒い水晶が壁と天井を覆い、かすかに脈打つ。"
+ },
+ "6e58ecc4": {
+  "en": "This crystal has grown all the way to the Sealstone. The monster at its root is further in.",
+  "ja": "この水晶が封印石まで伸びたんです。根になっている魔物が奥にいます。"
+ },
+ "822d2178": {
+  "en": "Two switches (○). Past the crystal gate (▦) is its nest.",
+  "ja": "スイッチ(○)は二つ。水晶の扉(▦)の先が奴の巣だ。"
+ },
+ "8db0f01b": {
+  "en": "A giant monster that was chewing and swallowing crystal slowly lifts its head.",
+  "ja": "水晶をかみ砕いていた巨大な魔物がゆっくりと顔を上げる。"
+ },
+ "156786e4": {
+  "en": "The Crystal Devourer… Defeat it and the crystal on the Sealstone should shatter too!",
+  "ja": "水晶の捕食者… あれを倒せば封印石の水晶も砕けるはずです！"
+ },
+ "72fe53d5": {
+  "en": "As the Crystal Devourer falls, cracks run through the black crystal all over the cave.",
+  "ja": "水晶の捕食者が倒れると、洞窟中の黒い水晶にひびが入る。"
+ },
+ "851ec1eb": {
+  "en": "…So cold… I want… to see the light…",
+  "ja": "…寒い… 光が… 見たい…"
+ },
+ "a93fee2a": {
+  "en": "…Did you hear that? Every time a monster falls, a voice….",
+  "ja": "…聞こえましたか？魔物が倒れるたびに声が…."
+ },
+ "cef583f9": {
+  "en": "The Seal comes first for now. Let's go back to the cave's Seal 封 .",
+  "ja": "今は封印が先だ。洞窟の封印 封 へ戻ろう。"
+ },
+ "372d1fdd": {
+  "en": "Wind Ridge — a narrow mountain path to the trade village. Gusts shove at your body.",
+  "ja": "風の尾根 — 商人村へ続く細い山道。突風が体を押し返す。"
+ },
+ "353895ac": {
+  "en": "This ridge has a master. One that commands the gusts. It'll be blocking the pass before the village.",
+  "ja": "この尾根には主がいる。突風を操る奴さ。村の手前の道をふさいでるはずだ。"
+ },
+ "9cb849c3": {
+  "en": "Word is there are a few chests hidden too. Hope one of them holds a bow for me.",
+  "ja": "宝箱もいくつか隠してあるって噂だ。オレの弓になる物もあるといいな。"
+ },
+ "c812f117": {
+  "en": "In the middle of the pass, a whirlwind gathers into a human shape.",
+  "ja": "道の真ん中で、つむじ風が人の形にまとまる。"
+ },
+ "7c8d28f0": {
+  "en": "There you are, Gust Master. Arrows bend in this wind, so let's finish it up close!",
+  "ja": "出たな、突風の主。矢が曲がるから近くで片をつけるぞ！"
+ },
+ "1bb614d8": {
+  "en": "The gusts die down, and the roofs of the trade village come into view below the ridge.",
+  "ja": "突風が収まり、尾根の下に商人村の屋根が見える。"
+ },
+ "d887afca": {
+  "en": "…I wonder if my brother came this way too.",
+  "ja": "…兄貴もこの道を通ったのかな。"
+ },
+ "c311a929": {
+  "en": "Your brother?",
+  "ja": "お兄さんですか？"
+ },
+ "1a4d0fce": {
+  "en": "Nah, just talking to myself. Let's go — gear up in the village first.",
+  "ja": "いや、独り言さ。行こう — まず村で装備を整えるぞ。"
+ },
+ "013d039a": {
+  "en": "Rift Depths — land and sky blur into one, and dark red light beats like a pulse.",
+  "ja": "裂け目の深部 — 大地と空の境が消え、赤黒い光が脈のように打つ。"
+ },
+ "a4361c66": {
+  "en": "The altar is past here. We have to open the inner door (▦) with two switches (○).",
+  "ja": "祭壇はこの先だ。スイッチ(○)二つで奥の扉(▦)を開けないと。"
+ },
+ "d43063a1": {
+  "en": "The shadows in this place… they sound as if they are crying.",
+  "ja": "ここの影たち… 泣いているように聞こえます。"
+ },
+ "6c9361b5": {
+  "en": "A giant shadow that is nothing but a mouth plugs the pass to the altar.",
+  "ja": "祭壇への道を、口だけが残った巨大な影がふさいでいる。"
+ },
+ "5795d02d": {
+  "en": "The last gate, then. Everyone, let's go!",
+  "ja": "最後の関門か。全員、行くぞ！"
+ },
+ "638d98bf": {
+  "en": "The Depths Glutton scatters, and countless voices brush past all at once.",
+  "ja": "深部の餓鬼が散り、無数の声が一度にかすめていく。"
+ },
+ "c7061640": {
+  "en": "…Give back… the light…",
+  "ja": "…光を… 返して…"
+ },
+ "130b707e": {
+  "en": "…Kael. What on earth are those shadows?",
+  "ja": "…ケイル。あの影たち、一体何なんだ。"
+ },
+ "4903ad19": {
+  "en": "…Once the last Seal is raised, I'll tell you everything. I promise.",
+  "ja": "…最後の封印を立てたら、全部話すよ。約束する。"
+ },
+ "e53e85fc": {
+  "en": "All three Seals have regained the light of Dawn.",
+  "ja": "三つの封印がすべて黎明の光を取り戻した。"
+ },
+ "5b1f6a41": {
+  "en": "The scattered light gathers into one, and the Rift slowly closes.",
+  "ja": "散っていた光がひとつに集まり、裂け目がゆっくりと閉じる。"
+ },
+ "7eed8967": {
+  "en": "Over Argen, long sunk in ashen gray — morning breaks for the first time in ages.",
+  "ja": "灰色に沈んでいたアルゲンに — 久しぶりの朝が明ける。"
+ },
+ "d2c1e85f": {
+  "en": "…We did it. The Dawn has returned.",
+  "ja": "…やりました。黎明が戻りました。"
+ },
+ "346ec8a3": {
+  "en": "With everyone's strength. Because the four of us were together.",
+  "ja": "みんなの力で。俺たち四人が一緒だったからだ。"
+ },
+ "5961afd3": {
+  "en": "But Kael — that presence beyond the Seals still hasn't gone.",
+  "ja": "けどケイル — 封印の向こうのあの気配、まだ消えてないぜ。"
+ },
+ "23ee7637": {
+  "en": "…Yes. The Source of Dawn lies beyond the Rift. And so does the one who wants it.",
+  "ja": "…ああ。黎明の根源は裂け目の向こう。そしてそれを狙う者も。"
+ },
+ "33a74bc3": {
+  "en": "In the far darkness, a giant shadow slowly opens its eyes.",
+  "ja": "遠い闇の中、巨大な影がゆっくりと目を開く。"
+ },
+ "08370421": {
+  "en": "So they raised the Seals again… Interesting. Next time, I shall go myself.",
+  "ja": "封印を立て直した者たちか… 面白い。次は我が自ら行こう。"
+ },
+ "bd60b001": {
+  "en": "— Everyone's Pixel Adventure · Part 1 \"The Three Seals\" End —",
+  "ja": "— みんなのピクセル冒険 · 第1部 「三つの封印」 完 —"
+ },
+ "e3d1973e": {
+  "en": "Time ",
+  "ja": "所要時間 "
+ },
+ "83287bf0": {
+  "en": " · in battle ",
+  "ja": " · うち戦闘 "
+ },
+ "79d31c2b": {
+  "en": " · battles ",
+  "ja": " · 戦闘 "
+ },
+ "59478f3e": {
+  "en": "Thank you for playing!  Choose \"Continue\" on the title screen to begin Part 2.",
+  "ja": "遊んでくれてありがとう！  タイトルで「つづきから」を選ぶと第2部が始まります。"
+ },
+ "2e350215": {
+  "en": "It's the first Seal's Guardian. Pass its trial and the Seal will answer the Dawn.",
+  "ja": "一つ目の封印の守護者だ。試練を越えれば封印が黎明に応える。"
+ },
+ "5693784f": {
+  "en": "The Sealstone turns black, and a giant shadow rises — the Rift Guardian!",
+  "ja": "封印石が黒く染まり、巨大な影が身を起こす — 裂け目の守護者！"
+ },
+ "8b56c25f": {
+  "en": "The second Seal's Guardian… it is the abyss itself. Be careful.",
+  "ja": "二つ目の封印の守護者… 深淵そのものです。気をつけて。"
+ },
+ "0e035b66": {
+  "en": "Mia, I'm leaving our backs to you. Here we go!",
+  "ja": "ミア、後ろは任せた。行くぞ！"
+ },
+ "c6c6710a": {
+  "en": "Darkness swirls and a giant form surges up — the Abyss Guardian!",
+  "ja": "闇が渦巻き、巨大な姿がせり上がる — 深淵の守護者！"
+ },
+ "bbc96684": {
+  "en": "The last Seal's Guardian — the End Guardian. Give it everything!",
+  "ja": "最後の封印の守護者 — 終焉の守護者だ。全力で！"
+ },
+ "0fbabe52": {
+  "en": "We've come this far. Everyone… let's end this!",
+  "ja": "ここまで来た。みんな… 終わらせよう！"
+ },
+ "79b2f6ff": {
+  "en": "The altar blazes dark red and a giant shadow shoots up — the End Guardian!",
+  "ja": "祭壇が赤黒く燃え上がり、巨大な影が噴き上がる — 終焉の守護者！"
+ }
+}
