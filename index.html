@@ -1683,7 +1683,7 @@ const ADMOB_REWARD_TEST='ca-app-pub-3940256099942544/5224354917';  // 구글 공
 const ADMOB_INTER_TEST ='ca-app-pub-3940256099942544/1033173712';
 const ADMOB_REWARD_REAL='ca-app-pub-9017259597860535/9735519558';  // AdMob 단위 'rewarded' (2026-12-10 생성)
 const ADMOB_INTER_REAL ='ca-app-pub-9017259597860535/4810495931';  // AdMob 단위 'interstitial' — 5회/사용자/일 빈도 제한
-const ADS_ENABLED=false;      // ← strings.xml 의 admob_app_id 를 실 앱 ID 로 바꾼 AAB 가 프로덕션에 올라간 뒤에 true
+const ADS_ENABLED=true;       // 2026-12-11 켬 — 실 앱 ID 가 든 프로덕션 vc8 이 스토어에 올라간 뒤. 끄려면 false 로 바꿔 배포(앱 업데이트 없이 바로 꺼진다)
 const AD_TRACK_TEST=/MSAdsTest/.test((navigator&&navigator.userAgent)||'');   // 테스트 트랙 AAB
 const ADS_ON=ADS_ENABLED && !AD_TRACK_TEST && !!ADMOB_REWARD_REAL;
 const ADMOB_REWARD_ID=ADMOB_REWARD_REAL||ADMOB_REWARD_TEST, ADMOB_INTER_ID=ADMOB_INTER_REAL||ADMOB_INTER_TEST;
