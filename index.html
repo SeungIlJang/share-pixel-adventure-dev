@@ -1679,10 +1679,14 @@ function adGold(){ if(adGoldLeft()<=0) return; adShow(()=>{ const n=adGoldAmount
         (앱 ID 는 네이티브라 OTA 로 안 바뀐다 — strings.xml 의 admob_app_id, app/BUILD.md 참고)
    *_REAL 이 비어 있으면 ADS_ENABLED 를 켜도 광고가 나가지 않는다. 시험용 ID 가 실수로
    프로덕션에 나가는 길을 막아 둔 것이다. */
-const ADMOB_REWARD_TEST='ca-app-pub-3940256099942544/5224354917';  // 구글 공개 시험용 — 수익 없음
-const ADMOB_INTER_TEST ='ca-app-pub-3940256099942544/1033173712';
-const ADMOB_REWARD_REAL='ca-app-pub-9017259597860535/9735519558';  // AdMob 단위 'rewarded' (2026-12-10 생성)
-const ADMOB_INTER_REAL ='ca-app-pub-9017259597860535/4810495931';  // AdMob 단위 'interstitial' — 5회/사용자/일 빈도 제한
+/* 플랫폼(2026-12-11): AdMob 은 앱·단위 ID 가 Android 와 iOS 에서 따로다. 남의 플랫폼 단위로 요청하면 광고가 안 나온다. */
+const AD_IOS=(()=>{ try{ const C=window.Capacitor; return !!(C&&C.getPlatform&&C.getPlatform()==='ios'); }catch(e){ return false; } })();
+const ADMOB_REWARD_TEST=AD_IOS?'ca-app-pub-3940256099942544/1712485313':'ca-app-pub-3940256099942544/5224354917';  // 구글 공개 시험용 — 수익 없음
+const ADMOB_INTER_TEST =AD_IOS?'ca-app-pub-3940256099942544/4411468910':'ca-app-pub-3940256099942544/1033173712';
+const ADMOB_REWARD_REAL=AD_IOS?'ca-app-pub-9017259597860535/9302017088'    // iOS 단위 'rewarded' (2026-12-11 생성)
+                              :'ca-app-pub-9017259597860535/9735519558';   // Android 단위 'rewarded' (2026-12-10 생성)
+const ADMOB_INTER_REAL =AD_IOS?'ca-app-pub-9017259597860535/7797363722'    // iOS 단위 'interstitial' — 5회/사용자/일 빈도 제한
+                              :'ca-app-pub-9017259597860535/4810495931';   // Android 단위 'interstitial' — 5회/사용자/일 빈도 제한
 const ADS_ENABLED=true;       // 2026-12-11 켬 — 실 앱 ID 가 든 프로덕션 vc8 이 스토어에 올라간 뒤. 끄려면 false 로 바꿔 배포(앱 업데이트 없이 바로 꺼진다)
 const AD_TRACK_TEST=/MSAdsTest/.test((navigator&&navigator.userAgent)||'');   // 테스트 트랙 AAB
 const ADS_ON=ADS_ENABLED && !AD_TRACK_TEST && !!ADMOB_REWARD_REAL;
