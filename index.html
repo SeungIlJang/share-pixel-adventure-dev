@@ -1681,9 +1681,9 @@ function adGold(){ if(adGoldLeft()<=0) return; adShow(()=>{ const n=adGoldAmount
    프로덕션에 나가는 길을 막아 둔 것이다. */
 const ADMOB_REWARD_TEST='ca-app-pub-3940256099942544/5224354917';  // 구글 공개 시험용 — 수익 없음
 const ADMOB_INTER_TEST ='ca-app-pub-3940256099942544/1033173712';
-const ADMOB_REWARD_REAL='';   // ← 프로덕션 승인 뒤 AdMob 에서 받은 보상형 단위 ID
-const ADMOB_INTER_REAL ='';   // ← 같은 앱의 전면 단위 ID
-const ADS_ENABLED=false;      // ← 프로덕션 승인 전까지 false
+const ADMOB_REWARD_REAL='ca-app-pub-9017259597860535/9735519558';  // AdMob 단위 'rewarded' (2026-12-10 생성)
+const ADMOB_INTER_REAL ='ca-app-pub-9017259597860535/4810495931';  // AdMob 단위 'interstitial' — 5회/사용자/일 빈도 제한
+const ADS_ENABLED=false;      // ← strings.xml 의 admob_app_id 를 실 앱 ID 로 바꾼 AAB 가 프로덕션에 올라간 뒤에 true
 const AD_TRACK_TEST=/MSAdsTest/.test((navigator&&navigator.userAgent)||'');   // 테스트 트랙 AAB
 const ADS_ON=ADS_ENABLED && !AD_TRACK_TEST && !!ADMOB_REWARD_REAL;
 const ADMOB_REWARD_ID=ADMOB_REWARD_REAL||ADMOB_REWARD_TEST, ADMOB_INTER_ID=ADMOB_INTER_REAL||ADMOB_INTER_TEST;
