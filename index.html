@@ -1689,7 +1689,8 @@ const ADMOB_INTER_REAL =AD_IOS?'ca-app-pub-9017259597860535/7797363722'    // iO
                               :'ca-app-pub-9017259597860535/4810495931';   // Android 단위 'interstitial' — 5회/사용자/일 빈도 제한
 const ADS_ENABLED=true;       // 2026-12-11 켬 — 실 앱 ID 가 든 프로덕션 vc8 이 스토어에 올라간 뒤. 끄려면 false 로 바꿔 배포(앱 업데이트 없이 바로 꺼진다)
 const AD_TRACK_TEST=/MSAdsTest/.test((navigator&&navigator.userAgent)||'');   // 테스트 트랙 AAB
-const ADS_ON=ADS_ENABLED && !AD_TRACK_TEST && !!ADMOB_REWARD_REAL;
+const ADS_IOS_ENABLED=false;   // 2026-12-11 끔 — iOS 는 TestFlight·심사·스토어가 같은 빌드라 UA 토큰으로 못 가른다. App Store 승인·게시 뒤에 true 로 바꿔 배포한다(앱 업데이트 없이 켜진다)
+const ADS_ON=ADS_ENABLED && !AD_TRACK_TEST && !!ADMOB_REWARD_REAL && (!AD_IOS || ADS_IOS_ENABLED);
 const ADMOB_REWARD_ID=ADMOB_REWARD_REAL||ADMOB_REWARD_TEST, ADMOB_INTER_ID=ADMOB_INTER_REAL||ADMOB_INTER_TEST;
 /* AdMob 연결(앱 전용): 앱에 @capacitor-community/admob 플러그인이 들어 있을 때만 window.RewardAd 를 만든다. 웹에서는 아무 일도 하지 않는다.
    광고는 미리 하나 불러 두고, 보고 나면 다음 것을 다시 불러 둔다. 못 불러오면 30초 뒤에 다시 시도하고 그동안 버튼은 숨는다.
